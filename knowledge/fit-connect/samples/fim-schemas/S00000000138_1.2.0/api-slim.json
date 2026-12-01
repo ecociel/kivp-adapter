@@ -1,0 +1,110 @@
+{
+  "fim_id": "S00000000138",
+  "fim_version": "1.2.0",
+  "nummernkreis": "00000",
+  "name": "Antrag Ausstellung Schwerbehindertenausweises",
+  "bezeichnung": "Antrag auf Ausstellung eines Schwerbehindertenausweises",
+  "beschreibung": null,
+  "definition": "Einen Schwerbehindertenausweis kann jeder Mensch erhalten, der nachweislich einen Grad der Behinderung (GdB) von 50 und mehr nachweisen kann und dessen Wohnsitz sich in Deutschland befindet. Eine Gleichstellung einer Behinderung unter 50 berechtigt nicht dazu, einen Anspruch auf einen Schwerbehindertenausweis geltend machen zu können.",
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2026-11-17",
+  "status_gesetzt_durch": "Bundesministerium für Arbeit und Soziales (BMAS)",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000285",
+  "steckbrief_name": "Antrag Ausstellung Schwerbehindertenausweises",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 60 SGB I v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+    },
+    {
+      "text": "§ 2 SGB IX v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/sgb_9_2018/__2.html"
+    },
+    {
+      "text": "§ 152 SGB IX v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/sgb_9_2018/__152.html"
+    },
+    {
+      "text": "§ 214 (1) SGB IX v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/sgb_9_2018/__214.html"
+    },
+    {
+      "text": "§ 13 SGB X v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/sgb_10/__13.html"
+    },
+    {
+      "text": "§ 37 SGB X v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/sgb_10/__37.html"
+    },
+    {
+      "text": "§ 1 (5) SchwbAwV v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/schwbawv/__1.html"
+    },
+    {
+      "text": "§ 5 SchwbAwV v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/schwbawv/__5.html"
+    },
+    {
+      "text": "§ 6 (1) Nr. 1 SchwbAwV v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/schwbawv/__6.html"
+    },
+    {
+      "text": "§ 9 SchwbAwV v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/schwbawv/__9.html"
+    },
+    {
+      "text": "Muster 5 SchwbAwV v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/schwbawv/muster_5.html"
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Stamminformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Neue Version aufgrund der Anpassung von Metadaten",
+  "veroeffentlichungsdatum": "2026-11-17",
+  "letzte_aenderung": "2026-11-17T15:50:38Z",
+  "last_update": "2026-12-01T02:44:36.012093Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001080",
+      "fim_version": "1.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001289",
+      "fim_version": "1.2.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S00000000138V1.2.0_2026-11-17-1794930641466.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000138V1.2.0_2026-11-17-1794930641466.schema.json",
+      "upload_time": "2026-11-17T15:50:41.466782Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000138V1.2.0_2026-11-17-1794930641940.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000138V1.2.0_2026-11-17-1794930641940.xsd",
+      "upload_time": "2026-11-17T15:50:41.940120Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 18,
+  "datenfeldgruppen_count": 4,
+  "children_count": 6
+}

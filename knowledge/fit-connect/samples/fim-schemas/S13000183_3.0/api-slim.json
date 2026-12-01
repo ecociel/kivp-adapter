@@ -1,0 +1,560 @@
+{
+  "fim_id": "S13000183",
+  "fim_version": "3.0",
+  "nummernkreis": "13000",
+  "name": "Abmeldung Wohnsitz Anzeige",
+  "bezeichnung": "Anzeige zur Abmeldung des Wohnsitzes",
+  "beschreibung": null,
+  "definition": "Die Abmeldung dient dazu, persönliche Daten einer Person im Melderegister zu ändern. Gründe der Abmeldung kann ein Umzug ins Ausland, die Abmeldung des Nebenwohnsitzes oder die Abmeldung des Wohnsitzes auf einem Binnen- oder Seeschiff sein.",
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2024-10-21",
+  "status_gesetzt_durch": "Ministerium für Inneres, Bau und Digitalisierung M-V (IM M-V)",
+  "gueltig_ab": "2015-11-01",
+  "gueltig_bis": null,
+  "steckbrief_id": "D13000065",
+  "steckbrief_name": "Anzeige Abmeldung Wohnsitz ",
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "§ 17 (2), § 24 (1) BMG; Nr. 17.2 BMGVwV",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": "Methodische Freigabe",
+  "veroeffentlichungsdatum": "2024-07-10",
+  "letzte_aenderung": "2024-10-21T14:10:01Z",
+  "last_update": "2026-08-11T02:19:41.150736Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S13000183V3.0_2025-11-25-1764060268046.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-25-1764060268046.schema.json",
+      "upload_time": "2025-11-25T08:44:28.046095Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-19-1763519069020.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-19-1763519069020.schema.json",
+      "upload_time": "2025-11-19T02:24:29.020179Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-18-1763456225229.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-18-1763456225229.schema.json",
+      "upload_time": "2025-11-18T08:57:05.229230Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-11-1762827906174.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-11-1762827906174.schema.json",
+      "upload_time": "2025-11-11T02:25:06.174489Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-10-1762765604246.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-10-1762765604246.schema.json",
+      "upload_time": "2025-11-10T09:06:44.246487Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-04-1762223025558.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-04-1762223025558.schema.json",
+      "upload_time": "2025-11-04T02:23:45.558775Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-03-1762166709330.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-03-1762166709330.schema.json",
+      "upload_time": "2025-11-03T10:45:09.330583Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-22-1761099807723.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-22-1761099807723.schema.json",
+      "upload_time": "2025-10-22T02:23:27.723795Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-21-1761038811699.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-21-1761038811699.schema.json",
+      "upload_time": "2025-10-21T09:26:51.699803Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-16-1760600261708.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-16-1760600261708.schema.json",
+      "upload_time": "2025-10-16T07:37:41.708768Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-16-1760599706811.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-16-1760599706811.schema.json",
+      "upload_time": "2025-10-16T07:28:26.811166Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-16-1757989352093.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-16-1757989352093.schema.json",
+      "upload_time": "2025-09-16T02:22:32.093291Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-15-1757924130444.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-15-1757924130444.schema.json",
+      "upload_time": "2025-09-15T08:15:30.444182Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-12-1757643742498.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-12-1757643742498.schema.json",
+      "upload_time": "2025-09-12T02:22:22.498665Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-11-1757608481869.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-11-1757608481869.schema.json",
+      "upload_time": "2025-09-11T16:34:41.869259Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-08-14-1755138233551.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-08-14-1755138233551.schema.json",
+      "upload_time": "2025-08-14T02:23:53.551995Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-08-13-1755086157533.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-08-13-1755086157533.schema.json",
+      "upload_time": "2025-08-13T11:55:57.533480Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-30-1753876284970.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-30-1753876284970.schema.json",
+      "upload_time": "2025-07-30T11:51:24.970466Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-30-1753876128201.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-30-1753876128201.schema.json",
+      "upload_time": "2025-07-30T11:48:48.201490Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-23-1753259114030.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-23-1753259114030.schema.json",
+      "upload_time": "2025-07-23T08:25:14.030389Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-23-1753258797712.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-23-1753258797712.schema.json",
+      "upload_time": "2025-07-23T08:19:57.712116Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-23-1753237305137.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-23-1753237305137.schema.json",
+      "upload_time": "2025-07-23T02:21:45.137489Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-22-1753189652732.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-22-1753189652732.schema.json",
+      "upload_time": "2025-07-22T13:07:32.732272Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-04-1751595654107.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-04-1751595654107.schema.json",
+      "upload_time": "2025-07-04T02:20:54.107877Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-03-1751540010823.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-03-1751540010823.schema.json",
+      "upload_time": "2025-07-03T10:53:30.823051Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-01-1751362879363.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-01-1751362879363.schema.json",
+      "upload_time": "2025-07-01T09:41:19.363093Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-01-1751362712006.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-01-1751362712006.schema.json",
+      "upload_time": "2025-07-01T09:38:32.006984Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-27-1750990787935.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-27-1750990787935.schema.json",
+      "upload_time": "2025-06-27T02:19:47.935497Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-26-1750937445638.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-26-1750937445638.schema.json",
+      "upload_time": "2025-06-26T11:30:45.638606Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-23-1750679118159.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-23-1750679118159.schema.json",
+      "upload_time": "2025-06-23T11:45:18.159656Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-23-1750679068070.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-23-1750679068070.schema.json",
+      "upload_time": "2025-06-23T11:44:28.070319Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-21-1750501397151.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-21-1750501397151.schema.json",
+      "upload_time": "2025-06-21T10:23:17.151410Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-21-1750500709629.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-21-1750500709629.schema.json",
+      "upload_time": "2025-06-21T10:11:49.629230Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-19-1750337627312.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-19-1750337627312.schema.json",
+      "upload_time": "2025-06-19T12:53:47.312798Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-19-1750337507388.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-19-1750337507388.schema.json",
+      "upload_time": "2025-06-19T12:51:47.388112Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-18-1750213287088.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-18-1750213287088.schema.json",
+      "upload_time": "2025-06-18T02:21:27.088183Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-17-1750148774366.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-17-1750148774366.schema.json",
+      "upload_time": "2025-06-17T08:26:14.366227Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-05-23-1747966699040.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-05-23-1747966699040.schema.json",
+      "upload_time": "2025-05-23T02:18:19.040863Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-05-22-1747917781335.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-05-22-1747917781335.schema.json",
+      "upload_time": "2025-05-22T12:43:01.335173Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-04-30-1746013886957.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-04-30-1746013886957.schema.json",
+      "upload_time": "2025-04-30T11:51:26.957117Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-04-22-1745311575942.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-04-22-1745311575942.schema.json",
+      "upload_time": "2025-04-22T08:46:15.942092Z"
+    },
+    {
+      "filename": "S13000183V3.0_2024-07-10-1720626756556.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2024-07-10-1720626756556.schema.json",
+      "upload_time": "2024-07-10T15:52:36.556956Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S13000183V3.0_2026-08-02-1785690481269.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2026-08-02-1785690481269.xsd",
+      "upload_time": "2026-08-02T17:08:01.269324Z"
+    },
+    {
+      "filename": "S13000183V3.0_2026-05-04-1777905508861.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2026-05-04-1777905508861.xsd",
+      "upload_time": "2026-05-04T14:38:28.861049Z"
+    },
+    {
+      "filename": "S13000183V3.0_2026-04-10-1775811986862.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2026-04-10-1775811986862.xsd",
+      "upload_time": "2026-04-10T09:06:26.862079Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-12-02-1764683305676.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-12-02-1764683305676.xsd",
+      "upload_time": "2025-12-02T13:48:25.676158Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-25-1764060268358.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-25-1764060268358.xsd",
+      "upload_time": "2025-11-25T08:44:28.358884Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-19-1763519069330.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-19-1763519069330.xsd",
+      "upload_time": "2025-11-19T02:24:29.330362Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-18-1763456225577.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-18-1763456225577.xsd",
+      "upload_time": "2025-11-18T08:57:05.577529Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-11-1762827906454.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-11-1762827906454.xsd",
+      "upload_time": "2025-11-11T02:25:06.454563Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-10-1762765604566.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-10-1762765604566.xsd",
+      "upload_time": "2025-11-10T09:06:44.566737Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-04-1762223025843.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-04-1762223025843.xsd",
+      "upload_time": "2025-11-04T02:23:45.843073Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-11-03-1762166709634.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-11-03-1762166709634.xsd",
+      "upload_time": "2025-11-03T10:45:09.634500Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-22-1761099808040.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-22-1761099808040.xsd",
+      "upload_time": "2025-10-22T02:23:28.040849Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-21-1761038812020.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-21-1761038812020.xsd",
+      "upload_time": "2025-10-21T09:26:52.020966Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-16-1760600262016.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-16-1760600262016.xsd",
+      "upload_time": "2025-10-16T07:37:42.016899Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-10-16-1760599707147.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-10-16-1760599707147.xsd",
+      "upload_time": "2025-10-16T07:28:27.147781Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-16-1757989352409.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-16-1757989352409.xsd",
+      "upload_time": "2025-09-16T02:22:32.409932Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-15-1757924130762.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-15-1757924130762.xsd",
+      "upload_time": "2025-09-15T08:15:30.762347Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-12-1757643742797.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-12-1757643742797.xsd",
+      "upload_time": "2025-09-12T02:22:22.797705Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-09-11-1757608482202.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-09-11-1757608482202.xsd",
+      "upload_time": "2025-09-11T16:34:42.202651Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-08-14-1755138233848.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-08-14-1755138233848.xsd",
+      "upload_time": "2025-08-14T02:23:53.848085Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-08-13-1755086157824.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-08-13-1755086157824.xsd",
+      "upload_time": "2025-08-13T11:55:57.824854Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-30-1753876285440.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-30-1753876285440.xsd",
+      "upload_time": "2025-07-30T11:51:25.440134Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-30-1753876128531.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-30-1753876128531.xsd",
+      "upload_time": "2025-07-30T11:48:48.531590Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-23-1753259114328.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-23-1753259114328.xsd",
+      "upload_time": "2025-07-23T08:25:14.328907Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-23-1753258798000.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-23-1753258798000.xsd",
+      "upload_time": "2025-07-23T08:19:58.000211Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-23-1753237305414.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-23-1753237305414.xsd",
+      "upload_time": "2025-07-23T02:21:45.414822Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-22-1753189653046.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-22-1753189653046.xsd",
+      "upload_time": "2025-07-22T13:07:33.046393Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-04-1751595654395.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-04-1751595654395.xsd",
+      "upload_time": "2025-07-04T02:20:54.395062Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-03-1751540011111.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-03-1751540011111.xsd",
+      "upload_time": "2025-07-03T10:53:31.111076Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-01-1751362879661.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-01-1751362879661.xsd",
+      "upload_time": "2025-07-01T09:41:19.661786Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-07-01-1751362712327.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-07-01-1751362712327.xsd",
+      "upload_time": "2025-07-01T09:38:32.327837Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-27-1750990788247.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-27-1750990788247.xsd",
+      "upload_time": "2025-06-27T02:19:48.247759Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-26-1750937445915.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-26-1750937445915.xsd",
+      "upload_time": "2025-06-26T11:30:45.915174Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-23-1750679118459.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-23-1750679118459.xsd",
+      "upload_time": "2025-06-23T11:45:18.459989Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-23-1750679068384.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-23-1750679068384.xsd",
+      "upload_time": "2025-06-23T11:44:28.384088Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-21-1750501397432.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-21-1750501397432.xsd",
+      "upload_time": "2025-06-21T10:23:17.432130Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-21-1750500709911.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-21-1750500709911.xsd",
+      "upload_time": "2025-06-21T10:11:49.911459Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-19-1750337627603.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-19-1750337627603.xsd",
+      "upload_time": "2025-06-19T12:53:47.603425Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-19-1750337507677.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-19-1750337507677.xsd",
+      "upload_time": "2025-06-19T12:51:47.677571Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-18-1750213287369.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-18-1750213287369.xsd",
+      "upload_time": "2025-06-18T02:21:27.369013Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-06-17-1750148774653.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-06-17-1750148774653.xsd",
+      "upload_time": "2025-06-17T08:26:14.653152Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-05-23-1747966699371.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-05-23-1747966699371.xsd",
+      "upload_time": "2025-05-23T02:18:19.371013Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-05-22-1747917781648.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-05-22-1747917781648.xsd",
+      "upload_time": "2025-05-22T12:43:01.648116Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-04-30-1746013887370.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-04-30-1746013887370.xsd",
+      "upload_time": "2025-04-30T11:51:27.370938Z"
+    },
+    {
+      "filename": "S13000183V3.0_2025-04-22-1745311576217.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2025-04-22-1745311576217.xsd",
+      "upload_time": "2025-04-22T08:46:16.217055Z"
+    },
+    {
+      "filename": "S13000183V3.0_2024-07-10-1720626757320.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2024-07-10-1720626757320.xsd",
+      "upload_time": "2024-07-10T15:52:37.320396Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S13000183V3.0_2024-07-10-1720626755470.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S13000183V3.0_2024-07-10-1720626755470.xdf2.xml",
+      "upload_time": "2024-07-10T15:52:35.470658Z",
+      "code_lists": [
+        {
+          "id": 10440,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10440/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:wohnungsarten_2022-03-10",
+          "is_external": false
+        },
+        {
+          "id": 10441,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10441/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2023-02-24",
+          "is_external": false
+        },
+        {
+          "id": 10442,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10442/genericode.xml",
+          "short_name": null,
+          "long_name": "Geschlecht",
+          "genericode_canonical_version_uri": "urn:xpersonenstand:schluesseltabelle:geschlecht_3",
+          "is_external": false
+        },
+        {
+          "id": 10443,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10443/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staatsangehörigkeit aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staatsangehoerigkeit_2023-02-24",
+          "is_external": false
+        },
+        {
+          "id": 10444,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10444/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:Vertretung_2023-10-11",
+          "is_external": false
+        },
+        {
+          "id": 10445,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10445/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:natuerliche-person-juristische-person-personenhandelsgesellschaft_2021-07-19",
+          "is_external": false
+        },
+        {
+          "id": 10446,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10446/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:anschrift-inland-oder-ausland_2021-06-18",
+          "is_external": false
+        },
+        {
+          "id": 10447,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10447/genericode.xml",
+          "short_name": null,
+          "long_name": "Rechtsformen",
+          "genericode_canonical_version_uri": "urn:xoev-de:xunternehmen:codeliste:rechtsformen_2.2",
+          "is_external": false
+        },
+        {
+          "id": 10448,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/10448/genericode.xml",
+          "short_name": null,
+          "long_name": "Funktion oder Rolle einer Person",
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:funktion-oder-rolle-einer-Person_2024-04-09",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 35,
+  "datenfeldgruppen_count": 21,
+  "children_count": 5
+}

@@ -195,30 +195,36 @@ def parse_xdf_file(path: str) -> ParsedSchema:
     fields: dict[FieldId, ParsedField] = {}
     groups: dict[GroupId, ParsedGroup] = {}
     
-    for f in root.iter():
-        if _ln(f) == "datenfeldgruppe":
-            typ = _text(_child(f, "feldart"))
-            is_field = typ in {"input", "select", "label", "locked"}
-            
-            fid, fver = _ident(f)
+    # Walk the entire tree to find datenfeld and datenfeldgruppe elements
+    for el in schema_el.iter():
+        local = _ln(el)
+        
+        if local == "datenfeld":
+            fid, fver = _ident(el)
             if not fid or not fver:
                 continue
             
-            if is_field:
-                field_id = FieldId(fid, fver)
+            field_id = FieldId(fid, fver)
+            if field_id not in fields:  # Avoid duplicates
                 fields[field_id] = ParsedField(
                     field_id=field_id,
-                    name=_first_name(f),
-                    feldart=typ,
-                    datentyp=_text(_child(f, "datentyp")),
-                    code_list=_code_list_ref(f),
-                    inline_werte=tuple(_inline_werte(f)),
+                    name=_first_name(el),
+                    feldart=_text(_child(el, "feldart")),
+                    datentyp=_text(_child(el, "datentyp")),
+                    code_list=_code_list_ref(el),
+                    inline_werte=tuple(_inline_werte(el)),
                 )
-            else:
-                group_id = GroupId(fid, fver)
+        
+        elif local == "datenfeldgruppe":
+            gid, gver = _ident(el)
+            if not gid or not gver:
+                continue
+            
+            group_id = GroupId(gid, gver)
+            if group_id not in groups:  # Avoid duplicates
                 groups[group_id] = ParsedGroup(
                     group_id=group_id,
-                    name=_first_name(f),
+                    name=_first_name(el),
                 )
     
     return ParsedSchema(

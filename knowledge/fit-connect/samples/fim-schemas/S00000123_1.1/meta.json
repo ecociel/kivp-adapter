@@ -1,0 +1,223 @@
+{
+  "fim_id": "S00000123",
+  "fim_version": "1.1",
+  "domain_tag": "Soziales",
+  "reason": "Bund XDF2 gold: Antrag Leistungen zur Sicherung des Lebensunterhalts",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:55:14.276024+01:00",
+  "errors": [
+    "POST converter -> 400: {\"detail\":\"Missing code lists: ['urn:de:fim:codeliste:eheliches-kind_2021-06-23', 'urn:de:fim:codeliste:heizungsart_2019-04-03', 'urn:de:fim:codeliste:einnahmenartwohngeld_2020-10-08', 'urn:de:fim:codeliste:einforderungvonunterhalt_2019-04-09', 'urn:de:fim:codeliste:ausbildungart_2019-04-09', 'urn:d"
+  ],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000123/1.1",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000123/1.1/xdf",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D00000114/1.2"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag Leistungen zur Sicherung des Lebensunterhalts ",
+  "bezeichnung": "Antrag auf Leistungen zur Sicherung des Lebensunterhalts",
+  "nummernkreis": "00000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D00000114",
+  "steckbrief_name": "Antrag Leistungen Sicherung Lebensunterhalt ",
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S00000123V1.1_2026-08-02-1785689845477.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2026-08-02-1785689845477.xsd",
+      "upload_time": "2026-08-02T16:57:25.477983Z"
+    },
+    {
+      "filename": "S00000123V1.1_2026-05-04-1777904636002.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2026-05-04-1777904636002.xsd",
+      "upload_time": "2026-05-04T14:23:56.002187Z"
+    },
+    {
+      "filename": "S00000123V1.1_2026-04-10-1775811289926.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2026-04-10-1775811289926.xsd",
+      "upload_time": "2026-04-10T08:54:49.926449Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-12-02-1764682521264.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-12-02-1764682521264.xsd",
+      "upload_time": "2025-12-02T13:35:21.264180Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-11-25-1764058865562.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-11-25-1764058865562.xsd",
+      "upload_time": "2025-11-25T08:21:05.562157Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-11-18-1763455758661.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-11-18-1763455758661.xsd",
+      "upload_time": "2025-11-18T08:49:18.661631Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-11-18-1763455337400.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-11-18-1763455337400.xsd",
+      "upload_time": "2025-11-18T08:42:17.400394Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-11-10-1762765156597.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-11-10-1762765156597.xsd",
+      "upload_time": "2025-11-10T08:59:16.597896Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-10-16-1760598797195.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-10-16-1760598797195.xsd",
+      "upload_time": "2025-10-16T07:13:17.195563Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-09-15-1757923680349.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-09-15-1757923680349.xsd",
+      "upload_time": "2025-09-15T08:08:00.349991Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-09-11-1757609179861.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-09-11-1757609179861.xsd",
+      "upload_time": "2025-09-11T16:46:19.861612Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-09-11-1757607959428.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-09-11-1757607959428.xsd",
+      "upload_time": "2025-09-11T16:25:59.428833Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-09-11-1757607553288.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-09-11-1757607553288.xsd",
+      "upload_time": "2025-09-11T16:19:13.288321Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-08-13-1755085752388.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-08-13-1755085752388.xsd",
+      "upload_time": "2025-08-13T11:49:12.388101Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-08-13-1755085340187.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-08-13-1755085340187.xsd",
+      "upload_time": "2025-08-13T11:42:20.187371Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-30-1753875922257.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-30-1753875922257.xsd",
+      "upload_time": "2025-07-30T11:45:22.257517Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-30-1753875314498.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-30-1753875314498.xsd",
+      "upload_time": "2025-07-30T11:35:14.498824Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-23-1753258723203.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-23-1753258723203.xsd",
+      "upload_time": "2025-07-23T08:18:43.203253Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-22-1753188907295.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-22-1753188907295.xsd",
+      "upload_time": "2025-07-22T12:55:07.295346Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-03-1751539625825.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-03-1751539625825.xsd",
+      "upload_time": "2025-07-03T10:47:05.825093Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-03-1751539241276.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-03-1751539241276.xsd",
+      "upload_time": "2025-07-03T10:40:41.276413Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-01-1751362497454.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-01-1751362497454.xsd",
+      "upload_time": "2025-07-01T09:34:57.454664Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-07-01-1751361958281.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-07-01-1751361958281.xsd",
+      "upload_time": "2025-07-01T09:25:58.281117Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-06-27-1750990268888.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-06-27-1750990268888.xsd",
+      "upload_time": "2025-06-27T02:11:08.888654Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-06-26-1750936704585.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-06-26-1750936704585.xsd",
+      "upload_time": "2025-06-26T11:18:24.585321Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-06-23-1750678725630.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-06-23-1750678725630.xsd",
+      "upload_time": "2025-06-23T11:38:45.630699Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-06-21-1750499993445.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-06-21-1750499993445.xsd",
+      "upload_time": "2025-06-21T09:59:53.445886Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-06-19-1750337263328.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-06-19-1750337263328.xsd",
+      "upload_time": "2025-06-19T12:47:43.328043Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-06-17-1750147987425.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-06-17-1750147987425.xsd",
+      "upload_time": "2025-06-17T08:13:07.425260Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-05-22-1747917356314.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-05-22-1747917356314.xsd",
+      "upload_time": "2025-05-22T12:35:56.314124Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-05-22-1747916991132.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-05-22-1747916991132.xsd",
+      "upload_time": "2025-05-22T12:29:51.132587Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-04-30-1746013508514.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-04-30-1746013508514.xsd",
+      "upload_time": "2025-04-30T11:45:08.514840Z"
+    },
+    {
+      "filename": "S00000123V1.1_2025-03-28-1743148838325.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2025-03-28-1743148838325.xsd",
+      "upload_time": "2025-03-28T08:00:38.325785Z"
+    },
+    {
+      "filename": "S00000123V1.1_2024-03-27-1711566966130.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000123V1.1_2024-03-27-1711566966130.xsd",
+      "upload_time": "2024-03-27T19:16:06.130223Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 1016457,
+  "schema_json_source": "not-offered",
+  "converter_status": 400,
+  "converter_content_type": "application/json",
+  "converter_error_excerpt": "{\"detail\":\"Missing code lists: ['urn:de:fim:codeliste:eheliches-kind_2021-06-23', 'urn:de:fim:codeliste:heizungsart_2019-04-03', 'urn:de:fim:codeliste:einnahmenartwohngeld_2020-10-08', 'urn:de:fim:codeliste:einforderungvonunterhalt_2019-04-09', 'urn:de:fim:codeliste:ausbildungart_2019-04-09', 'urn:de:fim:codeliste:anschrift-inland-oder-ausland_2021-06-18', 'urn:xpersonenstand:schluesseltabelle:geschlecht_3', 'urn:de:fim:codeliste:erwerbsstatuswohngeld_2020-10-08', 'urn:de:fim:codeliste:unterhalt",
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0",
+      "is_latest": false,
+      "name": "Antrag Leistungen zur Sicherung des Lebensunterhalts"
+    },
+    {
+      "fim_version": "1.1",
+      "is_latest": false,
+      "name": "Antrag Leistungen zur Sicherung des Lebensunterhalts"
+    },
+    {
+      "fim_version": "1.2",
+      "is_latest": true,
+      "name": "Antrag Leistungen Sicherung Lebensunterhalt "
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

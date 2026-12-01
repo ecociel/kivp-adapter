@@ -1,0 +1,140 @@
+{
+  "fim_id": "S05000001297",
+  "fim_version": "2.2.0",
+  "nummernkreis": "05000",
+  "name": "Anzeige der Gewerbeummeldung",
+  "bezeichnung": "Gewerbeummeldung",
+  "beschreibung": null,
+  "definition": "Wenn ein Gewerbebetrieb örtlich verlegt oder der Gegenstand des Gewerbes gewechselt oder ausgedehnt oder eine Namensänderung vorgenommen werden soll, ist eine Gewerbeummeldung erforderlich.",
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2025-12-10",
+  "status_gesetzt_durch": "Ministerium für Wirtschaft, Industrie, Klimaschutz und Energie des Landes Nordrhein-Westfalen",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 14 GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 11 GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 15 GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "referenzbasiert",
+      "link": null
+    },
+    {
+      "text": "§ 8a HGB",
+      "link": null
+    },
+    {
+      "text": "§ 705 BGB",
+      "link": null
+    },
+    {
+      "text": "§ 11 (1) S. 2 Nr. 4 GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 8b HGB",
+      "link": null
+    },
+    {
+      "text": "§ 706 BGB",
+      "link": null
+    },
+    {
+      "text": "§ 707 BGB",
+      "link": null
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Referenzinformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Versionierung für Veröffentlichung",
+  "veroeffentlichungsdatum": "2025-12-10",
+  "letzte_aenderung": "2025-12-10T14:00:22Z",
+  "last_update": "2026-12-01T02:53:51.095429Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012329",
+      "fim_version": "2.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012330",
+      "fim_version": "2.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012331",
+      "fim_version": "2.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012335",
+      "fim_version": "2.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012408",
+      "fim_version": "2.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012409",
+      "fim_version": "2.2.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S05000001297V2.2.0_2026-08-02-1785691405601.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-08-02-1785691405601.xsd",
+      "upload_time": "2026-08-02T17:23:25.601957Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2026-05-04-1777904851898.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-05-04-1777904851898.xsd",
+      "upload_time": "2026-05-04T14:27:31.898009Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2026-04-10-1775811864053.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-04-10-1775811864053.xsd",
+      "upload_time": "2026-04-10T09:04:24.053835Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2026-03-23-1774281261380.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-03-23-1774281261380.xsd",
+      "upload_time": "2026-03-23T15:54:21.380442Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2025-12-10-1765375233172.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2025-12-10-1765375233172.xsd",
+      "upload_time": "2025-12-10T14:00:33.172893Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 87,
+  "datenfeldgruppen_count": 39,
+  "children_count": 10
+}

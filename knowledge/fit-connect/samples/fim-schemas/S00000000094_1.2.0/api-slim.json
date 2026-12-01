@@ -1,0 +1,109 @@
+{
+  "fim_id": "S00000000094",
+  "fim_version": "1.2.0",
+  "nummernkreis": "00000",
+  "name": "Benachrichtigung über die Beschäftigung einer schwangeren oder stillenden Frau",
+  "bezeichnung": "Benachrichtigung über die Beschäftigung einer schwangeren oder stillenden Frau nach § 27 (1) Mutterschutzgesetz (MuSchG)",
+  "beschreibung": null,
+  "definition": null,
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2026-11-30",
+  "status_gesetzt_durch": "BMBFSFJ",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 1 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+    },
+    {
+      "text": "§ 3 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+    },
+    {
+      "text": "§ 4 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__4.html"
+    },
+    {
+      "text": "§ 5 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__5.html"
+    },
+    {
+      "text": "§ 6 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__6.html"
+    },
+    {
+      "text": "§ 11 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+    },
+    {
+      "text": "§ 12 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__12.html"
+    },
+    {
+      "text": "§ 15 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__15.html"
+    },
+    {
+      "text": "§ 27 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__27.html"
+    },
+    {
+      "text": "§ 28 MuSchG v. 12.12.2019",
+      "link": "https://www.gesetze-im-internet.de/muschg_2018/__28.html"
+    },
+    {
+      "text": "§ 10 ArbZG v. 22.12.2020",
+      "link": "https://www.gesetze-im-internet.de/arbzg/__10.html"
+    },
+    {
+      "text": "§ 2 MuSchEltZV v. 15.2.2021",
+      "link": "https://www.gesetze-im-internet.de/muscheltzv/__2.html"
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Stamminformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Neue Version aufgrund der Anpassung von Metadaten",
+  "veroeffentlichungsdatum": "2026-11-30",
+  "letzte_aenderung": "2026-11-30T08:44:09Z",
+  "last_update": "2026-12-01T02:44:33.554413Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000000849",
+      "fim_version": "1.2.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S00000000094V1.2.0_2026-11-30-1796028255918.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000094V1.2.0_2026-11-30-1796028255918.schema.json",
+      "upload_time": "2026-11-30T08:44:15.918845Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000094V1.2.0_2026-11-30-1796028256615.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000094V1.2.0_2026-11-30-1796028256615.xsd",
+      "upload_time": "2026-11-30T08:44:16.615840Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 29,
+  "datenfeldgruppen_count": 13,
+  "children_count": 5
+}

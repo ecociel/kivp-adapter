@@ -1,0 +1,133 @@
+{
+  "fim_id": "S12000007",
+  "fim_version": "1.0",
+  "nummernkreis": "12000",
+  "name": "Antrag auf Ausbildungsduldung nach § 60c AufenthG",
+  "bezeichnung": "Antrag auf Ausbildungsduldung",
+  "beschreibung": null,
+  "definition": null,
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2023-09-26",
+  "status_gesetzt_durch": "Katharina Rodeike",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D12000001",
+  "steckbrief_name": "Antrag auf Ausbildungsduldung (nach § 60c AufenthG)",
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "§§ 48 Abs.1, 60 c AufenthG vom 16.08.2023; § 5 (2) PAuswG vom 21.6.2019; §§ 107, 1902 Bürgerliches Gesetzbuch (BGB) vom 12.11.2022",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": null,
+  "veroeffentlichungsdatum": "2024-02-27",
+  "letzte_aenderung": "2024-02-27T11:13:53.581000Z",
+  "last_update": "2026-08-02T17:04:16.825518Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S12000007V1.0_2025-11-25-1764058847416.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-11-25-1764058847416.schema.json",
+      "upload_time": "2025-11-25T08:20:47.416620Z"
+    },
+    {
+      "filename": "S12000007V1.0_2024-02-27-1709032438176.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2024-02-27-1709032438176.schema.json",
+      "upload_time": "2024-02-27T11:13:58.176930Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S12000007V1.0_2026-08-02-1785690256824.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2026-08-02-1785690256824.xsd",
+      "upload_time": "2026-08-02T17:04:16.824077Z"
+    },
+    {
+      "filename": "S12000007V1.0_2026-05-04-1777905488904.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2026-05-04-1777905488904.xsd",
+      "upload_time": "2026-05-04T14:38:08.904676Z"
+    },
+    {
+      "filename": "S12000007V1.0_2026-04-10-1775811251380.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2026-04-10-1775811251380.xsd",
+      "upload_time": "2026-04-10T08:54:11.380339Z"
+    },
+    {
+      "filename": "S12000007V1.0_2025-12-02-1764682497856.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-12-02-1764682497856.xsd",
+      "upload_time": "2025-12-02T13:34:57.856662Z"
+    },
+    {
+      "filename": "S12000007V1.0_2025-11-25-1764058848151.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-11-25-1764058848151.xsd",
+      "upload_time": "2025-11-25T08:20:48.151502Z"
+    },
+    {
+      "filename": "S12000007V1.0_2025-10-16-1760598783059.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-10-16-1760598783059.xsd",
+      "upload_time": "2025-10-16T07:13:03.059935Z"
+    },
+    {
+      "filename": "S12000007V1.0_2024-02-27-1709032438700.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2024-02-27-1709032438700.xsd",
+      "upload_time": "2024-02-27T11:13:58.700943Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S12000007V1.0_2024-02-27-1709032437543.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2024-02-27-1709032437543.xdf2.xml",
+      "upload_time": "2024-02-27T11:13:57.543314Z",
+      "code_lists": [
+        {
+          "id": 9316,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/9316/genericode.xml",
+          "short_name": null,
+          "long_name": "Geschlecht",
+          "genericode_canonical_version_uri": "urn:xpersonenstand:schluesseltabelle:geschlecht_3",
+          "is_external": false
+        },
+        {
+          "id": 9317,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/9317/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:identifikationsdokumenteinternational_2020-08-19",
+          "is_external": false
+        },
+        {
+          "id": 9318,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/9318/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:gesetzlicher-vertreter-bevollmaechtigter_2021-06-18",
+          "is_external": false
+        },
+        {
+          "id": 9319,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/9319/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staatsangehörigkeit aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staatsangehoerigkeit_2021-02-19",
+          "is_external": false
+        },
+        {
+          "id": 9320,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/9320/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2021-02-19",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 32,
+  "datenfeldgruppen_count": 13,
+  "children_count": 4
+}

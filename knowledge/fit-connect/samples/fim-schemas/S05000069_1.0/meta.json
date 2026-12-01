@@ -1,0 +1,98 @@
+{
+  "fim_id": "S05000069",
+  "fim_version": "1.0",
+  "domain_tag": "Soziales",
+  "reason": "NRW XDF2 gold: Ermäßigung / Befreiung von der Hundesteuer",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:56:44.139313+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S05000069/1.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S05000069/1.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-11-25-1764059084573.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D05000035/1.0"
+  },
+  "schema_api_status": 200,
+  "name": "Ermäßigung / Befreiung von der Hundesteuer",
+  "bezeichnung": "Ermäßigung / Befreiung von der Hundesteuer",
+  "nummernkreis": "05000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D05000035",
+  "steckbrief_name": "Ermäßigung / Befreiung von der Hundesteuer",
+  "json_schema_files": [
+    {
+      "filename": "S05000069V1.0_2025-11-25-1764059084573.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-11-25-1764059084573.schema.json",
+      "upload_time": "2025-11-25T08:24:44.573724Z"
+    },
+    {
+      "filename": "S05000069V1.0_2025-04-22-1745311049817.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-04-22-1745311049817.schema.json",
+      "upload_time": "2025-04-22T08:37:29.817375Z"
+    },
+    {
+      "filename": "S05000069V1.0_2024-01-22-1705942538995.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2024-01-22-1705942538995.schema.json",
+      "upload_time": "2024-01-22T16:55:38.995830Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S05000069V1.0_2026-08-02-1785689052566.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2026-08-02-1785689052566.xsd",
+      "upload_time": "2026-08-02T16:44:12.566475Z"
+    },
+    {
+      "filename": "S05000069V1.0_2026-05-04-1777904911184.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2026-05-04-1777904911184.xsd",
+      "upload_time": "2026-05-04T14:28:31.184047Z"
+    },
+    {
+      "filename": "S05000069V1.0_2026-04-10-1775811979603.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2026-04-10-1775811979603.xsd",
+      "upload_time": "2026-04-10T09:06:19.603665Z"
+    },
+    {
+      "filename": "S05000069V1.0_2025-12-02-1764682790410.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-12-02-1764682790410.xsd",
+      "upload_time": "2025-12-02T13:39:50.410848Z"
+    },
+    {
+      "filename": "S05000069V1.0_2025-11-25-1764059084874.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-11-25-1764059084874.xsd",
+      "upload_time": "2025-11-25T08:24:44.874824Z"
+    },
+    {
+      "filename": "S05000069V1.0_2025-10-16-1760599038976.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-10-16-1760599038976.xsd",
+      "upload_time": "2025-10-16T07:17:18.976373Z"
+    },
+    {
+      "filename": "S05000069V1.0_2025-04-22-1745311050115.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-04-22-1745311050115.xsd",
+      "upload_time": "2025-04-22T08:37:30.115618Z"
+    },
+    {
+      "filename": "S05000069V1.0_2024-01-22-1705942539367.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2024-01-22-1705942539367.xsd",
+      "upload_time": "2024-01-22T16:55:39.367482Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 54576,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S05000069V1.0_2025-11-25-1764059084573.schema.json",
+  "schema_json_bytes": 5490,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0",
+      "is_latest": true,
+      "name": "Ermäßigung / Befreiung von der Hundesteuer"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

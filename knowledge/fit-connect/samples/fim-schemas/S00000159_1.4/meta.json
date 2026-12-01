@@ -1,0 +1,68 @@
+{
+  "fim_id": "S00000159",
+  "fim_version": "1.4",
+  "domain_tag": "Soziales",
+  "reason": "Bund XDF2 gold: same Wohngeld Mietzuschuss Erstantrag service for XDF2 vs XDF3 comparison",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:54:16.267510+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000159/1.4",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000159/1.4/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2025-12-17-1765976447862.schema.json"
+  },
+  "schema_api_status": 200,
+  "name": "Wohngeld Mietzuschuss - Erstantrag",
+  "bezeichnung": "Erstantrag auf Wohngeld - Mietzuschuss  (§ 22 WoGG)",
+  "nummernkreis": "00000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": null,
+  "steckbrief_name": null,
+  "json_schema_files": [
+    {
+      "filename": "S00000159V1.4_2025-12-17-1765976447862.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2025-12-17-1765976447862.schema.json",
+      "upload_time": "2025-12-17T13:00:47.862507Z"
+    },
+    {
+      "filename": "S00000159V1.4_2024-01-22-1705942218366.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2024-01-22-1705942218366.schema.json",
+      "upload_time": "2024-01-22T16:50:18.366417Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000159V1.4_2026-08-02-1785690891322.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2026-08-02-1785690891322.xsd",
+      "upload_time": "2026-08-02T17:14:51.322220Z"
+    },
+    {
+      "filename": "S00000159V1.4_2026-05-04-1777904647530.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2026-05-04-1777904647530.xsd",
+      "upload_time": "2026-05-04T14:24:07.530693Z"
+    },
+    {
+      "filename": "S00000159V1.4_2026-04-10-1775811320585.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2026-04-10-1775811320585.xsd",
+      "upload_time": "2026-04-10T08:55:20.585477Z"
+    },
+    {
+      "filename": "S00000159V1.4_2025-12-17-1765976448730.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2025-12-17-1765976448730.xsd",
+      "upload_time": "2025-12-17T13:00:48.730711Z"
+    },
+    {
+      "filename": "S00000159V1.4_2024-01-22-1705942219513.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2024-01-22-1705942219513.xsd",
+      "upload_time": "2024-01-22T16:50:19.513177Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 1195315,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2025-12-17-1765976447862.schema.json",
+  "schema_json_bytes": 51622,
+  "leistungsschluessel": []
+}

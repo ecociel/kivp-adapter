@@ -1,0 +1,81 @@
+{
+  "fim_id": "S01000000096",
+  "fim_version": "1.0.0",
+  "nummernkreis": "01000",
+  "name": "Anzeige gemeinnütziger und gewerblicher Abfallsammlungen",
+  "bezeichnung": "Anzeige gemeinnütziger und gewerblicher Abfallsammlungen",
+  "beschreibung": "Originalwerte der XDF2-Datei:\n\t\t\t\tID: S17000753\n\t\t\t\tStatus: aktiv\n\t\t\t\tZusätzliche intern übergebene Werte:\n\t\t\t\tZugeordneter Dokumentsteckbrief: D17000633Anzeige gemeinnütziger und gewerblicher Abfallsammlungen\n\t\t\t\tLetzte Version: S17000753V0.1",
+  "definition": null,
+  "freigabe_status": 3,
+  "freigabe_status_label": "Entwurf",
+  "status_gesetzt_am": "2026-01-16",
+  "status_gesetzt_durch": "EfA SH",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 17 Kreislaufwirtschaftsgesetz (KrWG)",
+      "link": null
+    },
+    {
+      "text": "§ 18 Kreislaufwirtschaftsgesetz (KrWG)",
+      "link": null
+    },
+    {
+      "text": "§ 69 Kreislaufwirtschaftsgesetz (KrWG)",
+      "link": null
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "OZG-Referenzinformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Schleswig-Holstein"
+    }
+  ],
+  "versionshinweis": "Version erstellt ohne Angabe eines Versionshinweises.",
+  "veroeffentlichungsdatum": "2026-01-16",
+  "letzte_aenderung": "2026-01-16T16:16:54Z",
+  "last_update": "2026-12-01T02:48:54.145196Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S01000000096V1.0.0_2026-08-02-1785691422233.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000096V1.0.0_2026-08-02-1785691422233.xsd",
+      "upload_time": "2026-08-02T17:23:42.233968Z"
+    },
+    {
+      "filename": "S01000000096V1.0.0_2026-05-04-1777904709896.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000096V1.0.0_2026-05-04-1777904709896.xsd",
+      "upload_time": "2026-05-04T14:25:09.896767Z"
+    },
+    {
+      "filename": "S01000000096V1.0.0_2026-04-10-1775811480163.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000096V1.0.0_2026-04-10-1775811480163.xsd",
+      "upload_time": "2026-04-10T08:58:00.163867Z"
+    },
+    {
+      "filename": "S01000000096V1.0.0_2026-03-23-1774281073268.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000096V1.0.0_2026-03-23-1774281073268.xsd",
+      "upload_time": "2026-03-23T15:51:13.268213Z"
+    },
+    {
+      "filename": "S01000000096V1.0.0_2026-01-16-1768580220199.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000096V1.0.0_2026-01-16-1768580220199.xsd",
+      "upload_time": "2026-01-16T16:17:00.199646Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 113,
+  "datenfeldgruppen_count": 50,
+  "children_count": 19
+}

@@ -1,0 +1,191 @@
+{
+  "fim_id": "S03000328",
+  "fim_version": "1.0",
+  "nummernkreis": "03000",
+  "name": "Antrag auf Hilfe zur Pflege (FIM-Bundesstammdatenschema)",
+  "bezeichnung": "Antrag auf Hilfe zur Pflege",
+  "beschreibung": "Das vorliegende Stammdatenschema wurde mit Bezug auf folgende LeiKa-ID erstellt: Hilfe zur Pflege Bewilligung (99107014017000).",
+  "definition": null,
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2022-07-20",
+  "status_gesetzt_durch": "Bundesministerium für Arbeit und Soziales (BMAS)",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": null,
+  "steckbrief_name": null,
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "§§23, 61 bis 66 und §90, 93 und 94 Sozialgesetzbuch (SGB) Zwölftes Buch (XII), §§ 11, 13, 15 und 20 bis 21 Zehntes Buch Sozialgesetzbuch (SGB X), §528 Bürgerliches Gesetzbuch (BGB), § 152 Abs. 1 Neuntes Buch Sozialgesetzbuch (SGB IX)",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": null,
+  "veroeffentlichungsdatum": "2022-07-20",
+  "letzte_aenderung": "2024-01-22T16:58:54.544000Z",
+  "last_update": "2026-08-02T17:20:33.995308Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S03000328V1.0_2025-11-25-1764059001109.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2025-11-25-1764059001109.schema.json",
+      "upload_time": "2025-11-25T08:23:21.109162Z"
+    },
+    {
+      "filename": "S03000328V1.0_2025-04-22-1745310987131.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2025-04-22-1745310987131.schema.json",
+      "upload_time": "2025-04-22T08:36:27.131924Z"
+    },
+    {
+      "filename": "S03000328V1.0_2024-01-22-1705942759749.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2024-01-22-1705942759749.schema.json",
+      "upload_time": "2024-01-22T16:59:19.749841Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S03000328V1.0_2026-08-02-1785691233992.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2026-08-02-1785691233992.xsd",
+      "upload_time": "2026-08-02T17:20:33.992455Z"
+    },
+    {
+      "filename": "S03000328V1.0_2026-05-04-1777904802621.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2026-05-04-1777904802621.xsd",
+      "upload_time": "2026-05-04T14:26:42.621849Z"
+    },
+    {
+      "filename": "S03000328V1.0_2026-04-10-1775811724995.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2026-04-10-1775811724995.xsd",
+      "upload_time": "2026-04-10T09:02:04.995662Z"
+    },
+    {
+      "filename": "S03000328V1.0_2025-12-02-1764682695002.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2025-12-02-1764682695002.xsd",
+      "upload_time": "2025-12-02T13:38:15.002210Z"
+    },
+    {
+      "filename": "S03000328V1.0_2025-11-25-1764059001586.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2025-11-25-1764059001586.xsd",
+      "upload_time": "2025-11-25T08:23:21.586144Z"
+    },
+    {
+      "filename": "S03000328V1.0_2025-10-16-1760598949552.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2025-10-16-1760598949552.xsd",
+      "upload_time": "2025-10-16T07:15:49.552510Z"
+    },
+    {
+      "filename": "S03000328V1.0_2025-04-22-1745310987569.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2025-04-22-1745310987569.xsd",
+      "upload_time": "2025-04-22T08:36:27.569014Z"
+    },
+    {
+      "filename": "S03000328V1.0_2024-01-22-1705942760226.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2024-01-22-1705942760226.xsd",
+      "upload_time": "2024-01-22T16:59:20.226123Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S03000328V1.0_2024-01-22-1705942759004.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000328V1.0_2024-01-22-1705942759004.xdf2.xml",
+      "upload_time": "2024-01-22T16:59:19.004147Z",
+      "code_lists": [
+        {
+          "id": 2439,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2439/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:dokumenttyp:Antragsteller_2022-02-23",
+          "is_external": false
+        },
+        {
+          "id": 2440,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2440/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:unterhaltsanspruch_2022-04-04",
+          "is_external": false
+        },
+        {
+          "id": 2441,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2441/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staatsangehörigkeit aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staatsangehoerigkeit_2021-02-19",
+          "is_external": false
+        },
+        {
+          "id": 2442,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2442/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:Stationäre:Pflege_2022-04-20",
+          "is_external": false
+        },
+        {
+          "id": 2443,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2443/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:anschrift-inland-oder-ausland_2021-06-18",
+          "is_external": false
+        },
+        {
+          "id": 2444,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2444/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:gewünschte:pflegeart_2022-04-01",
+          "is_external": false
+        },
+        {
+          "id": 2445,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2445/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:Wohnsituation_2022-03-21",
+          "is_external": false
+        },
+        {
+          "id": 2446,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2446/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:Hilfestellende:Person_2022-04-01",
+          "is_external": false
+        },
+        {
+          "id": 2447,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2447/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:Beziehung:zu:der:Person_2022-04-04",
+          "is_external": false
+        },
+        {
+          "id": 2448,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2448/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2021-02-19",
+          "is_external": false
+        },
+        {
+          "id": 2449,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/2449/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:antragstellendeperson_2022-02-09",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 98,
+  "datenfeldgruppen_count": 37,
+  "children_count": 2
+}

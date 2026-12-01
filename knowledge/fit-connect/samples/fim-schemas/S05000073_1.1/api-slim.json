@@ -1,0 +1,158 @@
+{
+  "fim_id": "S05000073",
+  "fim_version": "1.1",
+  "nummernkreis": "05000",
+  "name": "Antrag planungsrechtliche Auskunft",
+  "bezeichnung": "Antrag planungsrechtliche Auskunft",
+  "beschreibung": "abgedeckte LeiKa-Leistungen: \"Vorhaben- und Erschließungsplan Auskunft\" (noch keine LeiKa-ID), \"Bebauungsplan Auskunft\" (99012011023000)\r\n",
+  "definition": null,
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2021-10-20",
+  "status_gesetzt_durch": "Jürgen Tischmacher (IMTB)",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D05000040",
+  "steckbrief_name": "Antrag planungsrechtliche Auskunft",
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "§§ 5 und 6 (5) BauGB",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": "kleinere methodische Anpassungen",
+  "veroeffentlichungsdatum": "2021-07-29",
+  "letzte_aenderung": "2024-01-22T16:56:01.672000Z",
+  "last_update": "2026-08-02T16:45:11.641313Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S05000073V1.1_2025-11-25-1764059086161.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2025-11-25-1764059086161.schema.json",
+      "upload_time": "2025-11-25T08:24:46.161829Z"
+    },
+    {
+      "filename": "S05000073V1.1_2025-04-22-1745311051410.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2025-04-22-1745311051410.schema.json",
+      "upload_time": "2025-04-22T08:37:31.410862Z"
+    },
+    {
+      "filename": "S05000073V1.1_2024-01-22-1705942575398.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2024-01-22-1705942575398.schema.json",
+      "upload_time": "2024-01-22T16:56:15.398660Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S05000073V1.1_2026-08-02-1785689111639.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2026-08-02-1785689111639.xsd",
+      "upload_time": "2026-08-02T16:45:11.639963Z"
+    },
+    {
+      "filename": "S05000073V1.1_2026-05-04-1777904912792.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2026-05-04-1777904912792.xsd",
+      "upload_time": "2026-05-04T14:28:32.792181Z"
+    },
+    {
+      "filename": "S05000073V1.1_2026-04-10-1775811982447.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2026-04-10-1775811982447.xsd",
+      "upload_time": "2026-04-10T09:06:22.447049Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S05000073V1.1_2024-01-22-1705942574605.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000073V1.1_2024-01-22-1705942574605.xdf2.xml",
+      "upload_time": "2024-01-22T16:56:14.605248Z",
+      "code_lists": [
+        {
+          "id": 1989,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1989/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:artderniederlassung_2020-08-19",
+          "is_external": false
+        },
+        {
+          "id": 1990,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1990/genericode.xml",
+          "short_name": null,
+          "long_name": "REG.Rechtsform",
+          "genericode_canonical_version_uri": "urn:xoev-de:xjustiz:codeliste:reg.rechtsform_2.0",
+          "is_external": false
+        },
+        {
+          "id": 1991,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1991/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:antragsteller_2020-12-18",
+          "is_external": false
+        },
+        {
+          "id": 1992,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1992/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:anschrift-inland-oder-ausland_2021-06-18",
+          "is_external": false
+        },
+        {
+          "id": 1993,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1993/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2020-05-11",
+          "is_external": false
+        },
+        {
+          "id": 1994,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1994/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Farbwuaswahl (binär)_0.1",
+          "is_external": false
+        },
+        {
+          "id": 1995,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1995/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Auswahl Dateiformat_0.1",
+          "is_external": false
+        },
+        {
+          "id": 1996,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1996/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Auswahl elektronisch / Papier_10.02.2021",
+          "is_external": false
+        },
+        {
+          "id": 1997,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1997/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Auswahlliste planungsrechtliche Dokumente_0.1",
+          "is_external": false
+        },
+        {
+          "id": 1998,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1998/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Auswahl alle / einzelne Dokumente_0.1",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 37,
+  "datenfeldgruppen_count": 16,
+  "children_count": 5
+}

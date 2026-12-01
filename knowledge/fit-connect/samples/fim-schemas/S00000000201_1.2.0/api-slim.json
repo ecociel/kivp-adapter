@@ -1,0 +1,125 @@
+{
+  "fim_id": "S00000000201",
+  "fim_version": "1.2.0",
+  "nummernkreis": "00000",
+  "name": "Antrag Fahrerlaubnis Erweiterung",
+  "bezeichnung": "Antrag Fahrerlaubnis Erweiterung",
+  "beschreibung": null,
+  "definition": null,
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2026-11-30",
+  "status_gesetzt_durch": "BMDV StV11",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000001752",
+  "steckbrief_name": "Antrag Erweiterung Fahrerlaubnis Klasse unbefristete Geldungsdauer",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 2 StVG",
+      "link": "https://www.gesetze-im-internet.de/stvg/__2.html"
+    },
+    {
+      "text": "§ 6 FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__6.html"
+    },
+    {
+      "text": "§ 9 FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__9.html"
+    },
+    {
+      "text": "§ 12 (3-5) FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__12.html"
+    },
+    {
+      "text": "§ 15 (3) FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__15.html"
+    },
+    {
+      "text": "§§ 17, 17a FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__17.html"
+    },
+    {
+      "text": "§ 19 FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__19.html"
+    },
+    {
+      "text": "§§ 21-22 FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__21.html"
+    },
+    {
+      "text": "§§ 30-31 FeV",
+      "link": "https://www.gesetze-im-internet.de/fev_2010/__30.html"
+    },
+    {
+      "text": "Anlage 6.1 FeV",
+      "link": null
+    },
+    {
+      "text": "Art. 7 Nr. 5 Buchst. b RL 2006/126/EG",
+      "link": null
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Stamminformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Neue Version aufgrund der Anpassung von Metadaten",
+  "veroeffentlichungsdatum": "2026-11-30",
+  "letzte_aenderung": "2026-11-30T15:45:14Z",
+  "last_update": "2026-12-01T02:45:12.707748Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001488",
+      "fim_version": "1.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001809",
+      "fim_version": "1.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001810",
+      "fim_version": "1.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001984",
+      "fim_version": "1.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001985",
+      "fim_version": "1.2.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S00000000201V1.2.0_2026-11-30-1796053519167.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000201V1.2.0_2026-11-30-1796053519167.schema.json",
+      "upload_time": "2026-11-30T15:45:19.167240Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000201V1.2.0_2026-11-30-1796053519379.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000201V1.2.0_2026-11-30-1796053519379.xsd",
+      "upload_time": "2026-11-30T15:45:19.379604Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 37,
+  "datenfeldgruppen_count": 4,
+  "children_count": 14
+}

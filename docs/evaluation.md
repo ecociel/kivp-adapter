@@ -7,13 +7,18 @@
 
 ## Executive Summary
 
-Analyzed 41 FIM Stammdatenschemata with available JSON Schema (from 50 total samples) covering 2,580 unique fields across XDF 2.0 and 3.0.0 formats. Three canonical schema designs were evaluated:
+**CORRECTED ANALYSIS:** Parsed all 50 FIM Stammdatenschemata directly from XDF XML (3,864 field occurrences across XDF 2.0 and 3.0.0). Measured true canonicalization: how many field occurrences map to concepts shared across multiple schemas, not just structural preservation.
 
-**Recommended approach: Hybrid JSON-Schema + Baukasten**
-- **Core structure:** Preserve JSON Schema structure (100% declarative coverage)
-- **Semantic normalization:** Augment with Baukasten field IDs for 22.6% of fields (common person/address/contact fields)
-- **Domain specifics:** Keep domain-specific fields as-is (77% of fields)
-- **Transform layer:** Reserve WASM for format conversions and business logic only (~0.3% date composition, plus provider-specific transforms)
+**Key Finding:** JSON-Schema with field ID reuse provides the best canonicalization coverage:
+- **52.1%** of field occurrences shared across ≥2 schemas
+- **25.7%** shared across ≥5 schemas  
+- **47.9%** provider-specific (legitimate domain variation)
+
+**Recommended approach: JSON-Schema + Baukasten annotations**
+- **Field ID reuse (52%):** FIM already reuses field IDs heavily across schemas
+- **Baukasten normalization (19%):** Common person/address/contact fields  
+- **Domain-specific (48%):** Service-specific fields preserved
+- **Transform layer:** Date composition only (~0.1% of fields), provider-specific transforms handled declaratively where possible
 
 ---
 
@@ -23,26 +28,28 @@ Analyzed 41 FIM Stammdatenschemata with available JSON Schema (from 50 total sam
 
 - **50 FIM Stammdatenschemata** selected from 1,384 latest schemas (fetched 2026-12-01 from fimportal.de API)
 - **Coverage:** 33 XDF 2.0, 17 XDF 3.0.0
+- **Total field occurrences:** 3,864 (counted from parsed XDF files)
 - **Domains:** Familie, Bauen, Ausländerwesen, Meldewesen, Sozialleistungen, Verkehr, Gewerbe, etc.
 - **Nummernkreise:** Bundesredaktion (00000) plus 9 Landesredaktionen (SH, HH, NI, NRW, HE, RP, BB, MV, Virtual)
 - **Field count range:** 18 (Schwerbehindertenausweis) to 256 (Leistungen zur Sicherung des Lebensunterhalts)
-- **Median:** 49 fields per schema
+- **Median:** ~77 fields per schema
 
 ### Experiment Design
 
-For each of 41 schemas with available JSON Schema (9 excluded due to converter failures):
+Parsed all 50 XDF XML files directly (not dependent on JSON Schema converter):
 
-1. Extract field definitions from JSON Schema `$defs` (FIM uses versioned field IDs as keys: `F60000227V1.1`)
-2. Attempt mapping to each canonical design
-3. Classify result:
-   - **Declarative:** Config-only mapping (ID match, structural preservation)
-   - **Needs transform:** Logic required (date composition, type conversion, business rules)
-   - **Unmapped:** No equivalent in canonical schema
+1. Parse each XDF file to extract fields (datenfeld elements) with IDs, names, datatypes
+2. For each canonical design, measure **cross-schema concept frequency:**
+   - Count how many schemas share each canonical concept
+   - Classify field occurrences as:
+     - **Shared ≥2:** Concept appears in 2+ schemas (true canonicalization)
+     - **Shared ≥5:** Concept appears in 5+ schemas (high reuse)
+     - **Provider-specific:** Concept unique to 1 schema (domain variation)
 
 Mapping strategies:
-- **Baukasten:** Match against 20 most frequent reusable FIM field/group IDs (from PROFILE.md top frequency table)
-- **Concept vocabulary:** Semantic name matching (heuristic: German label overlap + data type compatibility)
-- **JSON Schema:** Direct structural preservation
+- **Baukasten:** Match field IDs against 20 most frequent FIM building blocks (person/address/contact)
+- **Concept vocabulary:** Semantic name matching (heuristic: German label overlap)
+- **JSON Schema:** Count field ID reuse across schemas (not tautological preservation)
 
 ### Limitations
 
@@ -67,13 +74,20 @@ Mapping strategies:
 
 ## Results
 
-### Overall Coverage (41 schemas, 2,580 fields)
+### Overall Coverage (50 schemas, 3,864 field occurrences)
 
-| Design | Declarative | Needs Transform | Unmapped | Coverage |
-|--------|------------|----------------|----------|----------|
-| **Baukasten** | 584 (22.6%) | 9 (0.3%) | 1,987 (77.0%) | ■■□□□□□□□□ |
-| **Concept** | 609 (23.6%) | 152 (5.9%) | 1,819 (70.5%) | ■■□□□□□□□□ |
-| **JSON Schema** | 2,580 (100%) | 0 (0.0%) | 0 (0.0%) | ■■■■■■■■■■ |
+**Cross-Schema Canonicalization (non-tautological):**
+
+| Design | Shared ≥2 | Shared ≥5 | Provider-Specific |
+|--------|-----------|-----------|-------------------|
+| **Baukasten** | 717 (18.6%) | 717 (18.6%) | 0 (0.0%) |
+| **Concept** | 884 (22.9%) | 884 (22.9%) | 1 (0.0%) |
+| **JSON Schema (Field ID Reuse)** | 2,014 (52.1%) | 993 (25.7%) | 1,850 (47.9%) |
+
+**Interpretation:**
+- **Baukasten:** 18.6% coverage, but very consistent (address/name/contact in 44/50 schemas)
+- **Concept:** 22.9% with heuristic matching
+- **JSON Schema:** 52.1% shared across ≥2 schemas (true field ID reuse), 47.9% domain-specific
 
 ### Field Distribution Analysis
 

@@ -1,0 +1,291 @@
+{
+  "fim_id": "S00000159",
+  "fim_version": "1.4",
+  "nummernkreis": "00000",
+  "name": "Wohngeld Mietzuschuss - Erstantrag",
+  "bezeichnung": "Erstantrag auf Wohngeld - Mietzuschuss  (§ 22 WoGG)",
+  "beschreibung": "Dieses Datenfeldschema beschreibt die Datenfelder für den Erstantrag auf Mietzuschuss. ",
+  "definition": "Das Wohngeld dient der wirtschaftlichen Sicherung angemessenen und familiengerechten Wohnens und kann als Mietzuschuss geleistet werden. Dieses Stammdatenschema beschreibt den Erstantrag zum Wohngeld Mietzuschuss.",
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2022-12-14",
+  "status_gesetzt_durch": "BMI, SW II 4",
+  "gueltig_ab": "2020-01-01",
+  "gueltig_bis": null,
+  "steckbrief_id": null,
+  "steckbrief_name": null,
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "WoGG v. 12.08.2020; WoGV v. 06.07.2020; WoGVwV (Teil A) v. 28.06.2017; Papierantrag Mietzuschuss vom 28.07.2021; § 2 EStG, § 9a EStG v. 12.08.2020; § 1 HeizkostenV v. 05.10.2009; § 2 BetrKV v. 03.05.2012; Art. 6 (1) DSGVO (Verordnung (EU) 2016/679) vom 27.04.2016; § 60 SGB I v. 12.06.2020; § 13 SGB X, §§ 67a ff. SGB X v. 12.6.2020; § 107 BGB, § 1902 BGB v. 12.6.2020\r\n",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": "Anpassungen gemäß Papieranträge vom 28.07.2021",
+  "veroeffentlichungsdatum": "2021-12-02",
+  "letzte_aenderung": "2024-01-22T16:49:35.272000Z",
+  "last_update": "2026-08-02T17:14:51.325121Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00001361",
+      "fim_version": "1.4"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00001362",
+      "fim_version": "1.4"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00001370",
+      "fim_version": "1.4"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S00000159V1.4_2025-12-17-1765976447862.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2025-12-17-1765976447862.schema.json",
+      "upload_time": "2025-12-17T13:00:47.862507Z"
+    },
+    {
+      "filename": "S00000159V1.4_2024-01-22-1705942218366.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2024-01-22-1705942218366.schema.json",
+      "upload_time": "2024-01-22T16:50:18.366417Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000159V1.4_2026-08-02-1785690891322.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2026-08-02-1785690891322.xsd",
+      "upload_time": "2026-08-02T17:14:51.322220Z"
+    },
+    {
+      "filename": "S00000159V1.4_2026-05-04-1777904647530.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2026-05-04-1777904647530.xsd",
+      "upload_time": "2026-05-04T14:24:07.530693Z"
+    },
+    {
+      "filename": "S00000159V1.4_2026-04-10-1775811320585.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2026-04-10-1775811320585.xsd",
+      "upload_time": "2026-04-10T08:55:20.585477Z"
+    },
+    {
+      "filename": "S00000159V1.4_2025-12-17-1765976448730.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2025-12-17-1765976448730.xsd",
+      "upload_time": "2025-12-17T13:00:48.730711Z"
+    },
+    {
+      "filename": "S00000159V1.4_2024-01-22-1705942219513.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2024-01-22-1705942219513.xsd",
+      "upload_time": "2024-01-22T16:50:19.513177Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S00000159V1.4_2024-01-22-1705942215762.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000159V1.4_2024-01-22-1705942215762.xdf2.xml",
+      "upload_time": "2024-01-22T16:50:15.762399Z",
+      "code_lists": [
+        {
+          "id": 1026,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1026/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:verwandtschaftsverhältniswohngeld_2020-03-30",
+          "is_external": false
+        },
+        {
+          "id": 1027,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1027/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:wohngeldzahlungsempfängervertretung_2020-10-30",
+          "is_external": false
+        },
+        {
+          "id": 1028,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1028/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:erwerbsstatuswohngeld_2020-10-08",
+          "is_external": false
+        },
+        {
+          "id": 1029,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1029/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:janeinnachreichen_2020-10-21",
+          "is_external": false
+        },
+        {
+          "id": 1030,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1030/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:transferleistungsartwohngeld_2019-11-11",
+          "is_external": false
+        },
+        {
+          "id": 1031,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1031/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:frequenz_2020-03-20",
+          "is_external": false
+        },
+        {
+          "id": 1032,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1032/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staatsangehörigkeit aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staatsangehoerigkeit_2021-02-19",
+          "is_external": false
+        },
+        {
+          "id": 1033,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1033/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:verwandtschaftsverhaeltnisunterhaltsempfaenger_2019-11-27",
+          "is_external": false
+        },
+        {
+          "id": 1034,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1034/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:gdb_2020-10-23",
+          "is_external": false
+        },
+        {
+          "id": 1035,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1035/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:artderunterhaltszahlung_2020-02-17",
+          "is_external": false
+        },
+        {
+          "id": 1036,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1036/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:sempfaengerpersonorganisation_2020-10-08",
+          "is_external": false
+        },
+        {
+          "id": 1037,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1037/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:grundaenderunganzahlhaushaltsmitglieder_2020-10-19",
+          "is_external": false
+        },
+        {
+          "id": 1038,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1038/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:pauschalebetrag_2020-10-06",
+          "is_external": false
+        },
+        {
+          "id": 1039,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1039/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:wohnform_2020-10-08",
+          "is_external": false
+        },
+        {
+          "id": 1040,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1040/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:arteinmaligeeinnahmenwohngeld_2020-03-26",
+          "is_external": false
+        },
+        {
+          "id": 1041,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1041/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:familienstand-gekuerzt_2021-06-18",
+          "is_external": false
+        },
+        {
+          "id": 1042,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1042/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:gesetzlichervertreterbevollmächtigter_2021-03-19",
+          "is_external": false
+        },
+        {
+          "id": 1043,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1043/genericode.xml",
+          "short_name": null,
+          "long_name": "Geschlecht",
+          "genericode_canonical_version_uri": "urn:xpersonenstand:schluesseltabelle:geschlecht_3",
+          "is_external": false
+        },
+        {
+          "id": 1044,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1044/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:wohngeldzahlungsempfaenger_2020-10-30",
+          "is_external": false
+        },
+        {
+          "id": 1045,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1045/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:janachreichen_2020-10-23",
+          "is_external": false
+        },
+        {
+          "id": 1046,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1046/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:anschrift-inland-oder-ausland_2021-06-18",
+          "is_external": false
+        },
+        {
+          "id": 1047,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1047/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:wohnverhaeltnismitbewohneruntermieter_2020-10-21",
+          "is_external": false
+        },
+        {
+          "id": 1048,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1048/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:einnahmenartwohngeld_2020-10-08",
+          "is_external": false
+        },
+        {
+          "id": 1049,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1049/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2021-02-19",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 173,
+  "datenfeldgruppen_count": 107,
+  "children_count": 11
+}

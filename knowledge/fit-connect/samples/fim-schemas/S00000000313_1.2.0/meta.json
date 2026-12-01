@@ -1,0 +1,53 @@
+{
+  "fim_id": "S00000000313",
+  "fim_version": "1.2.0",
+  "domain_tag": "Familie/Kindergeld",
+  "reason": "Bund XDF3 gold: Anzeige Meldung Kinderreisepass",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:54:50.374274+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000000313/1.2.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000000313/1.2.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S00000000313V1.2.0_2026-11-05-1793897840270.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000001697/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Anzeige Meldung Kinderreisepass",
+  "bezeichnung": "Meldung bei Verlust und Wiederauffinden des Kinderpasses",
+  "nummernkreis": "00000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D99000001697",
+  "steckbrief_name": "Anzeige Meldung Kinderreisepass",
+  "json_schema_files": [
+    {
+      "filename": "S00000000313V1.2.0_2026-11-05-1793897840270.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000313V1.2.0_2026-11-05-1793897840270.schema.json",
+      "upload_time": "2026-11-05T16:57:20.270438Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000313V1.2.0_2026-11-05-1793897840862.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000313V1.2.0_2026-11-05-1793897840862.xsd",
+      "upload_time": "2026-11-05T16:57:20.862319Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 187462,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S00000000313V1.2.0_2026-11-05-1793897840270.schema.json",
+  "schema_json_bytes": 11300,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Anzeige Meldung Kinderreisepass"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}
