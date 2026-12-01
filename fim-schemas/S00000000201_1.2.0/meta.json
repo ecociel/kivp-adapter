@@ -1,0 +1,53 @@
+{
+  "fim_id": "S00000000201",
+  "fim_version": "1.2.0",
+  "domain_tag": "Kfz",
+  "reason": "Bund XDF3 gold: Antrag Fahrerlaubnis Erweiterung",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:36:14.286075+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000000201/1.2.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000000201/1.2.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S00000000201V1.2.0_2026-11-30-1796053519167.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000001752/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag Fahrerlaubnis Erweiterung",
+  "bezeichnung": "Antrag Fahrerlaubnis Erweiterung",
+  "nummernkreis": "00000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D99000001752",
+  "steckbrief_name": "Antrag Erweiterung Fahrerlaubnis Klasse unbefristete Geldungsdauer",
+  "json_schema_files": [
+    {
+      "filename": "S00000000201V1.2.0_2026-11-30-1796053519167.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000201V1.2.0_2026-11-30-1796053519167.schema.json",
+      "upload_time": "2026-11-30T15:45:19.167240Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000201V1.2.0_2026-11-30-1796053519379.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000201V1.2.0_2026-11-30-1796053519379.xsd",
+      "upload_time": "2026-11-30T15:45:19.379604Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 94566,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S00000000201V1.2.0_2026-11-30-1796053519167.schema.json",
+  "schema_json_bytes": 8836,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Antrag Erweiterung Fahrerlaubnis Klasse unbefristete Geldungsdauer"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

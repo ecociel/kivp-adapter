@@ -1,0 +1,25 @@
+[project]
+name = "kivp-adapter"
+version = "0.1.0"
+description = "Generic FIT-Connect consumer mapping FIM canonical schema to provider-specific schemas"
+authors = []
+requires-python = ">=3.12"
+dependencies = [
+    "lxml>=6.2.1",
+    "requests>=2.34.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+fetch-fim-catalog = "kivp_adapter.fetch_catalog:main"
+fetch-fim-samples = "kivp_adapter.fetch_samples:main"
+profile-fim-schemas = "kivp_adapter.profile_schemas:main"
+run-experiments = "kivp_adapter.experiments:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

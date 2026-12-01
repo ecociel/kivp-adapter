@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schema.fitko.de/fit-connect/metadata/dataset/process-SCHEMA_VERSION.schema.json",
+  "title": "FIT-Connect Process Information Schema",
+  "type": "object",
+  "description": "Informationen zu Prozessnachrichten.",
+  "required": [
+    "processes"
+  ],
+  "properties": {
+    "processes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "processModelId": {
+            "type": "string",
+            "format": "uri",
+            "description": "Eindeutige URI der Prozessdefinition inkl. Version"
+          },
+          "messages": {
+            "type": "array",
+            "description": "Liste von Nachrichtenflüssen",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "destinationId": {
+                  "type": "string",
+                  "format": "uuid",
+                  "minLength": 32,
+                  "maxLength": 36,
+                  "description": "Identifikator des Zustellpunktes im Format einer UUID"
+                },
+                "messageId": {
+                  "description": "ID eines Prozessschrittes innerhalb des durch `processModelId` definierten Prozesses.",
+                  "type": "string",
+                  "maxLength": 255
+                }
+              },
+              "required": [
+                "destinationId",
+                "messageId"
+              ]
+            }
+          }
+        },
+        "required": [
+          "processModelId",
+          "messages"
+        ]
+      }
+    }
+  }
+}

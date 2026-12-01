@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "type": "object",
+  "title": "Metadaten",
+  "description": "",
+  "required": [
+    "$schema",
+    "contentStructure"
+  ],
+  "properties": {
+    "$schema": {
+      "description": "URI des Schemas, dem diese Metadaten entsprechen. Zulässig sind alle Schema-URLs mit enthaltener Version 3.x.y, wobei x und y beliebige Minor- und Patch-Versionen gemäß https://semver.org/ sein können.",
+      "type": "string",
+      "pattern": "^https://schema\\.fitko\\.de/fit-connect/metadata/3\\.\\d+\\.\\d+/metadata\\.schema\\.json$"
+    },
+    "contentStructure": {
+      "$ref": "./definitions/contentStructure.json"
+    },
+    "paymentInformation": {
+      "$ref": "./definitions/paymentInformation.json"
+    },
+    "additionalReferenceInfo": {
+      "$ref": "./definitions/additionalReferenceInfo.json"
+    },
+    "author": {
+      "$ref": "./definitions/author.json"
+    },
+    "dataSets": {
+      "type": "array",
+      "description": "Ein Array, das beliebig viele untergeordnete Datensätze enthalten kann, von denen jeder einem ausgelagerten Schema entspricht. In jedem Element wird also neben den Nutzdaten an sich auch eine Referenz auf das zugehörige Schema angegeben.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "dataSetId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Eine ID, die innerhalb dieses Arrays eindeutig sein muss."
+          },
+          "schema": {
+            "type": "object",
+            "description": "Gibt das ausgelagerte Schema an, dem das `content`-Feld entsprechen muss. Für bestimmte Anwendungsfälle wie die Übermittlung von Identifikationsnachweisen gibt es Standard-Schemata. Die Verwendung von weiteren Schemata muss zwischen den Kommunikationspartnern abgestimmt werden.",
+            "required": [
+              "schemaUri",
+              "mimeType"
+            ],
+            "properties": {
+              "schemaUri": {
+                "type": "string",
+                "format": "uri",
+                "description": "Eindeutiger, versionierter Identifikator für das verwendete Schema in Form einer URL. Idealerweise, aber nicht notwendiger Weise, ist das Schema auch von dieser URL abrufbar."
+              },
+              "mimeType": {
+                "type": "string",
+                "description": "Datenformat der Nutzdaten.",
+                "enum": [
+                  "application/json",
+                  "application/xml",
+                  "application/jose"
+                ]
+              }
+            }
+          },
+          "hash": {
+            "$ref": "#/$defs/dataSetHash"
+          },
+          "description": {
+            "type": "string",
+            "description": "Menschenlesbare Beschreibung des dataSet-Elements."
+          },
+          "content": {
+            "description": "Die eigentlichen Nutzdaten des DataSets."
+          }
+        },
+        "required": [
+          "dataSetId",
+          "schema",
+          "hash",
+          "content"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "dataSetHash": {
+      "$ref": "definitions/dataSetHash.json"
+    }
+  }
+}

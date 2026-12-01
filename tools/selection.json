@@ -1,0 +1,313 @@
+{
+  "criteria": [
+    "Latest published version of each chosen S-ID as listed by GET /api/v1/schemas?is_latest=true on 2026-12-01 (1384 latest schemas in the public catalog).",
+    "Prefer fachlich freigegeben (gold), then silber, then methodisch freigegeben, then Entwurf. No inaktiv schemas.",
+    "Mix Bund (NK 00) and every Land Nummernkreis that actually has schemas in the catalog: 01, 02, 03, 05, 06, 07, 12, 13, plus 17 (Virtuelle Landesredaktion) and 60 (BOB). No latest schemas were present for 04, 08, 09, 10, 11, 14, 15, 16.",
+    "Mix domains: Meldewesen, Gewerbe, Kfz, Familie/Kindergeld, Bau, Soziales. No Stammdatenschema whose name/bezeichnung/beschreibung contains 'Kindergeld' or 'Elterngeld' was in the catalog; Familie is represented by Unterhaltsvorschuss, Kindertagesbetreuung, Kinderreisepass and Mutterschutz.",
+    "Include both XDF 2.0 and XDF 3.0.0, and two explicit 2/3 pairs (Wohngeld Mietzuschuss Erstantrag; Schwerbehindertenausweis).",
+    "Exclude test Nummernkreise 80–89. Skip S06000280 ('TEST - FIT-Connect-Datensatz').",
+    "Size mix is intended (Wohngeld and BOB likely large; some Anzeigen/Bescheinigungen likely smaller) and is verified after download, not assumed here."
+  ],
+  "items": [
+    {
+      "fim_id": "S00000000159",
+      "fim_version": "2.1.0",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF3 gold: Erstantrag Wohngeld Mietzuschuss (likely large); XDF3 half of a 2/3 pair"
+    },
+    {
+      "fim_id": "S00000159",
+      "fim_version": "1.4",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF2 gold: same Wohngeld Mietzuschuss Erstantrag service for XDF2 vs XDF3 comparison"
+    },
+    {
+      "fim_id": "S00000000138",
+      "fim_version": "1.2.0",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF3 gold: Antrag Ausstellung Schwerbehindertenausweises; XDF3 half of a 2/3 pair"
+    },
+    {
+      "fim_id": "S00000138",
+      "fim_version": "1.0",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF2 gold: same Schwerbehindertenausweis service for XDF2 vs XDF3 comparison"
+    },
+    {
+      "fim_id": "S00000000201",
+      "fim_version": "1.2.0",
+      "domain_tag": "Kfz",
+      "reason": "Bund XDF3 gold: Antrag Fahrerlaubnis Erweiterung"
+    },
+    {
+      "fim_id": "S00000124",
+      "fim_version": "1.2",
+      "domain_tag": "Kfz",
+      "reason": "Bund XDF2 gold: Antrag Fahrerlaubnis Erteilung (erstmalig)"
+    },
+    {
+      "fim_id": "S00000000312",
+      "fim_version": "1.2.0",
+      "domain_tag": "Meldewesen",
+      "reason": "Bund XDF3 gold: Anzeige Meldung Reisepass"
+    },
+    {
+      "fim_id": "S00000311",
+      "fim_version": "1.0",
+      "domain_tag": "Meldewesen",
+      "reason": "Bund XDF2 gold: Anzeige Meldung Personalausweis"
+    },
+    {
+      "fim_id": "S00000000094",
+      "fim_version": "1.2.0",
+      "domain_tag": "Familie/Kindergeld",
+      "reason": "Bund XDF3 gold: Benachrichtigung Beschäftigung schwangerer/stillender Frau (Mutterschutz)"
+    },
+    {
+      "fim_id": "S00000000313",
+      "fim_version": "1.2.0",
+      "domain_tag": "Familie/Kindergeld",
+      "reason": "Bund XDF3 gold: Anzeige Meldung Kinderreisepass"
+    },
+    {
+      "fim_id": "S00000000258",
+      "fim_version": "1.2.0",
+      "domain_tag": "Meldewesen",
+      "reason": "Bund XDF3 gold: Antrag Ausstellung mehrsprachiger Auszug Sterberegister"
+    },
+    {
+      "fim_id": "S00000000140",
+      "fim_version": "1.4.0",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF3 gold: Verpflichtungserklärung Aufenthaltserlaubnis"
+    },
+    {
+      "fim_id": "S00000225",
+      "fim_version": "1.1",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF2 gold: Beschleunigtes Fachkräfteverfahren Aufenthaltserlaubnis"
+    },
+    {
+      "fim_id": "S00000113",
+      "fim_version": "1.0",
+      "domain_tag": "Familie/Kindergeld",
+      "reason": "Bund XDF2 gold: Antrag Unterhaltsvorschuss (no Kindergeld Stammdatenschema found in the public catalog)"
+    },
+    {
+      "fim_id": "S00000123",
+      "fim_version": "1.1",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF2 gold: Antrag Leistungen zur Sicherung des Lebensunterhalts"
+    },
+    {
+      "fim_id": "S00000196",
+      "fim_version": "1.0",
+      "domain_tag": "Soziales",
+      "reason": "Bund XDF2 gold: Hilfe zum Lebensunterhalt Bewilligung"
+    },
+    {
+      "fim_id": "S00000219",
+      "fim_version": "1.0",
+      "domain_tag": "Gewerbe",
+      "reason": "Bund XDF2 gold: Gleichwertigkeit ausländischer Berufsqualifikationen zulassungspflichtiges Handwerk"
+    },
+    {
+      "fim_id": "S01000000096",
+      "fim_version": "1.0.0",
+      "domain_tag": "Gewerbe",
+      "reason": "SH XDF3 Entwurf (no gold/silber in NK 01): Anzeige gemeinnütziger und gewerblicher Abfallsammlungen"
+    },
+    {
+      "fim_id": "S01000000010",
+      "fim_version": "1.0.0",
+      "domain_tag": "Soziales",
+      "reason": "SH XDF3 Entwurf: Anzeige Betrieb einer Röntgeneinrichtung (Strahlenschutz / health-adjacent)"
+    },
+    {
+      "fim_id": "S02000000112",
+      "fim_version": "1.0.0",
+      "domain_tag": "Gewerbe",
+      "reason": "Hamburg XDF3 silber: Erlaubnis gemeinschaftlicher Eigenanbau Cannabis in Anbauvereinigungen"
+    },
+    {
+      "fim_id": "S02000000030",
+      "fim_version": "2.0.0",
+      "domain_tag": "Soziales",
+      "reason": "Hamburg XDF3 silber: Zustimmung Kündigung schwerbehinderter Menschen"
+    },
+    {
+      "fim_id": "S03000337",
+      "fim_version": "1.0",
+      "domain_tag": "Meldewesen",
+      "reason": "NI XDF2 gold: Anmeldung einer Bestattung"
+    },
+    {
+      "fim_id": "S03000364",
+      "fim_version": "1.0",
+      "domain_tag": "Meldewesen",
+      "reason": "NI XDF2 gold: Anzeige eines Sterbefalls"
+    },
+    {
+      "fim_id": "S03000328",
+      "fim_version": "1.0",
+      "domain_tag": "Soziales",
+      "reason": "NI XDF2 silber: Antrag auf Hilfe zur Pflege"
+    },
+    {
+      "fim_id": "S03000000853",
+      "fim_version": "1.0.0",
+      "domain_tag": "Soziales",
+      "reason": "NI XDF3 silber: Auszahlungsantrag für Zuwendungen"
+    },
+    {
+      "fim_id": "S05000083",
+      "fim_version": "1.0",
+      "domain_tag": "Bau",
+      "reason": "NRW XDF2 gold: Baugenehmigung vereinfachtes Verfahren § 64 BauO NRW"
+    },
+    {
+      "fim_id": "S05000080",
+      "fim_version": "1.0",
+      "domain_tag": "Bau",
+      "reason": "NRW XDF2 gold: Baugenehmigung Erteilung § 65 BauO NRW"
+    },
+    {
+      "fim_id": "S05000104",
+      "fim_version": "1.0",
+      "domain_tag": "Bau",
+      "reason": "NRW XDF2 gold: Bauvorbescheid Erteilung"
+    },
+    {
+      "fim_id": "S05000073",
+      "fim_version": "1.1",
+      "domain_tag": "Bau",
+      "reason": "NRW XDF2 silber: Antrag planungsrechtliche Auskunft"
+    },
+    {
+      "fim_id": "S05000001296",
+      "fim_version": "3.2.0",
+      "domain_tag": "Gewerbe",
+      "reason": "NRW XDF3 silber: Anzeige der Gewerbeanmeldung"
+    },
+    {
+      "fim_id": "S05000001297",
+      "fim_version": "2.2.0",
+      "domain_tag": "Gewerbe",
+      "reason": "NRW XDF3 silber: Anzeige der Gewerbeummeldung"
+    },
+    {
+      "fim_id": "S05000049",
+      "fim_version": "1.1",
+      "domain_tag": "Familie/Kindergeld",
+      "reason": "NRW XDF2 silber: Antrag auf Kindertagesbetreuung"
+    },
+    {
+      "fim_id": "S05000069",
+      "fim_version": "1.0",
+      "domain_tag": "Soziales",
+      "reason": "NRW XDF2 gold: Ermäßigung / Befreiung von der Hundesteuer"
+    },
+    {
+      "fim_id": "S05000058",
+      "fim_version": "1.0",
+      "domain_tag": "Kfz",
+      "reason": "NRW XDF2 silber: Bewohnerparkausweis"
+    },
+    {
+      "fim_id": "S05000001307",
+      "fim_version": "1.0.0",
+      "domain_tag": "Gewerbe",
+      "reason": "NRW XDF3 silber: Erlaubnis Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer, Wohnimmobilienverwalter"
+    },
+    {
+      "fim_id": "S05000078",
+      "fim_version": "1.0",
+      "domain_tag": "Kfz",
+      "reason": "NRW XDF2 silber: Umtausch einer deutschen Fahrerlaubnis in einen EU-Kartenführerschein"
+    },
+    {
+      "fim_id": "S06000178",
+      "fim_version": "0.4",
+      "domain_tag": "Kfz",
+      "reason": "Hessen XDF2 methodisch freigegeben (no gold/silber in NK 06): SDS Antrag Führerschein Ausstellung"
+    },
+    {
+      "fim_id": "S06000358",
+      "fim_version": "1.0",
+      "domain_tag": "Meldewesen",
+      "reason": "Hessen XDF2 Entwurf: Einbuergerung"
+    },
+    {
+      "fim_id": "S07000000219",
+      "fim_version": "1.2.0",
+      "domain_tag": "Gewerbe",
+      "reason": "RLP XDF3 silber: Antrag auf Eintragung in einen Jagdschein"
+    },
+    {
+      "fim_id": "S07000020",
+      "fim_version": "1.1",
+      "domain_tag": "Bau",
+      "reason": "RLP XDF2 silber: Einleiten von Abwasser in öffentliche Abwasseranlagen"
+    },
+    {
+      "fim_id": "S07000107",
+      "fim_version": "1.0",
+      "domain_tag": "Bau",
+      "reason": "RLP XDF2 silber: Antrag auf Bergbau Bewilligung erstmalig"
+    },
+    {
+      "fim_id": "S07000117",
+      "fim_version": "1.0",
+      "domain_tag": "Bau",
+      "reason": "RLP XDF2 silber: Wasserbuch Bereitstellung"
+    },
+    {
+      "fim_id": "S12000007",
+      "fim_version": "1.0",
+      "domain_tag": "Soziales",
+      "reason": "Brandenburg XDF2 silber: Antrag auf Ausbildungsduldung nach § 60c AufenthG"
+    },
+    {
+      "fim_id": "S13000247",
+      "fim_version": "1.0",
+      "domain_tag": "Meldewesen",
+      "reason": "MV XDF2 silber: Anmeldung Wohnsitz Anzeige"
+    },
+    {
+      "fim_id": "S13000183",
+      "fim_version": "3.0",
+      "domain_tag": "Meldewesen",
+      "reason": "MV XDF2 silber: Abmeldung Wohnsitz Anzeige"
+    },
+    {
+      "fim_id": "S13000061",
+      "fim_version": "4.2",
+      "domain_tag": "Bau",
+      "reason": "MV XDF2 gold: Vorlage Genehmigungsfreistellung Errichtung einer Anlage"
+    },
+    {
+      "fim_id": "S13000267",
+      "fim_version": "3.0",
+      "domain_tag": "Bau",
+      "reason": "MV XDF2 gold: Baubeginnsanzeige"
+    },
+    {
+      "fim_id": "S17000305",
+      "fim_version": "2.1",
+      "domain_tag": "Bau",
+      "reason": "Virtuelle Landesredaktion XDF2 gold: Antrag zur Verrechnung der Wasserentnahme"
+    },
+    {
+      "fim_id": "S17000391",
+      "fim_version": "1.2",
+      "domain_tag": "Bau",
+      "reason": "Virtuelle Landesredaktion XDF2 gold: Förderabgabe für Bergbautätigkeiten (Rheinland-Pfalz)"
+    },
+    {
+      "fim_id": "S60000011",
+      "fim_version": "2.2",
+      "domain_tag": "cross-cutting",
+      "reason": "FIM-Bausteine / BOB XDF2 gold: harmonized Baukastenelemente (S60000011), included as the shared field vocabulary reference"
+    }
+  ]
+}

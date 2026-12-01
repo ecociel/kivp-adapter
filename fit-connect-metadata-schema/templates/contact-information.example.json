@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "contentStructure": {
+    "attachments": [],
+    "data": {
+      "hash": {
+        "type": "sha512",
+        "content": "deadcafe0123456789deadcafe0123456789deadcafe0123456789deadcafe0123456789deadcafe0123456789deadcafe0123456789deadcafe0123456789de"
+      },
+      "submissionSchema": {
+        "schemaUri": "https://schema.fitko.de/fit-connect/id.bund.de/message_v6/1.0.0/zbp-message.schema.json",
+        "mimeType": "application/json"
+      }
+    }
+  },
+  "paymentInformation": {
+    "transactionUrl": "https://payment.bundesland.zzzz/api/v1/paymenttransaction/12002312/MELD-ANT-FORM-4711/9xxd-432x-6543-xfd6-gfdx-fd27",
+    "transactionRedirectUrl": "https://portal.bundesland.zzzz/ui/doPayment/9xxd-432x-6543-xfd6-gfdx-fd27-CHECKSUM",
+    "transactionReference": "KA-2020-1234",
+    "transactionId": "9xxd-432x-6543-xfd6-gfdx-fd27",
+    "paymentMethod": "CREDITCARD",
+    "status": "INITIAL"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "contentStructure": {
+    "data": {
+      "submissionSchema": {
+        "schemaUri": "https://schema.fitko.de/fim/s17000031_1.0.schema.json",
+        "mimeType": "application/json"
+      },
+      "hash": {
+        "type": "sha512",
+        "content": "cf47dac347eafc4215ab62192cecd498dd1bcd6ecbae1336bece9d7a883dafa93d4cdb66f52ca765fc238dc7cfff2eb64a060a4f98f678e8a5c9ddfd5607d143"
+      },
+      "signature": {
+        "signatureFormat": "asic",
+        "detachedSignature": true,
+        "content": "UGVyc29uYWxhdXN3ZWlzCg=="
+      }
+    },
+    "attachments": [
+      {
+        "filename": "Konzeptpapier.pdf",
+        "purpose": "attachment",
+        "attachmentId": "36a6f99b-b251-40b3-b20f-d32af8108351",
+        "description": "Begründete Grundlage und Ausgangslage des Antrags",
+        "mimeType": "application/pdf",
+        "hash": {
+          "type": "sha512",
+          "content": "657bfcb7ee646c05f35ee1d19976277e6d9176e43a281f2a7908327a9f406c69a773480f1be39f0e8c747d2f5c793cd65fb9e8c55ea447a0428e433f50730b9b"
+        },
+        "signature": {
+          "signatureFormat": "pdf",
+          "detachedSignature": false
+        }
+      },
+      {
+        "filename": "print.pdf",
+        "purpose": "form",
+        "attachmentId": "653dc130-305d-49a7-983f-c757e37f820a",
+        "description": "Antragsformular",
+        "mimeType": "application/pdf",
+        "hash": {
+          "type": "sha512",
+          "content": "06460743cfd9c7f3c8ca1c85298f53645b50feb10d09bcd0ead7c494ec7d11c477c83ad8ab9d1c0345c0e3ff3637954f2cc139f34c8b4b9ccb49a92ca3ad77a5"
+        },
+        "signature": {
+          "signatureFormat": "pdf",
+          "detachedSignature": true,
+          "content": "TG9yZW1JcHN1bVNpbmVEb2xvckFtZXRIaXBzZXIgU2F5IFdPT1AgQk9PUGJpQmFtCg=="
+        }
+      },
+      {
+        "filename": "deckblatt.pdf",
+        "purpose": "report",
+        "attachmentId": "383cc3e6-9c9b-41fb-a8e7-57160197ac3d",
+        "description": "Deckblatt mit Antrags-Metadaten",
+        "mimeType": "application/pdf",
+        "hash": {
+          "type": "sha512",
+          "content": "296c03a5fca7505e47b298b3b9e89e556208c3f50747cbf0a9abc646914a9fae362201006ef7f441b284d78aacaaf4b4c6cd6c17707d83df0e810f29688d391f"
+        }
+      }
+    ]
+  },
+  "paymentInformation": {
+    "transactionUrl": "https://payment.bundesland.zzzz/api/v1/paymenttransaction/12002312/MELD-ANT-FORM-4711/2ec6dad2-5606-4a85-82bc-19521ed5e192",
+    "transactionReference": "KA-2021-5678",
+    "transactionId": "2ec6dcc2-5606-4a95-82bc-19521fd5e192",
+    "paymentMethod": "GIROPAY",
+    "status": "FAILED",
+    "grossAmount": 15.00
+  },
+  "publicServiceType": {
+    "name": "Fördermittelantrag",
+    "identifier": "urn:de:fim:leika:leistung:99033013000000"
+  }
+}

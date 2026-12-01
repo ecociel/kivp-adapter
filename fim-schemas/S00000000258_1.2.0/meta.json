@@ -1,0 +1,53 @@
+{
+  "fim_id": "S00000000258",
+  "fim_version": "1.2.0",
+  "domain_tag": "Meldewesen",
+  "reason": "Bund XDF3 gold: Antrag Ausstellung mehrsprachiger Auszug Sterberegister",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:36:36.850107+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000000258/1.2.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000000258/1.2.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S00000000258V1.2.0_2026-11-17-1794930362889.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000001743/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag Ausstellung mehrsprachiger Auszug Sterberegister",
+  "bezeichnung": "Antrag auf Ausstellung eines mehrsprachigen Auszugs aus dem Personenstandsregister bei einem Sterbefall",
+  "nummernkreis": "00000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D99000001743",
+  "steckbrief_name": "Antrag Ausstellung mehrsprachiger Auszug Sterberegister",
+  "json_schema_files": [
+    {
+      "filename": "S00000000258V1.2.0_2026-11-17-1794930362889.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000258V1.2.0_2026-11-17-1794930362889.schema.json",
+      "upload_time": "2026-11-17T15:46:02.889661Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000258V1.2.0_2026-11-17-1794930363893.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000258V1.2.0_2026-11-17-1794930363893.xsd",
+      "upload_time": "2026-11-17T15:46:03.893756Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 255930,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S00000000258V1.2.0_2026-11-17-1794930362889.schema.json",
+  "schema_json_bytes": 12745,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Antrag Ausstellung mehrsprachiger Auszug Sterberegister"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}
