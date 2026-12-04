@@ -1,0 +1,93 @@
+{
+  "fim_id": "S05000001307",
+  "fim_version": "1.0.0",
+  "nummernkreis": "05000",
+  "name": "Antrag auf Erlaubnis für Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer und Wohnimmobilienverwalter",
+  "bezeichnung": "Antrag auf Erlaubnis für Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer und Wohnimmobilienverwalter",
+  "beschreibung": null,
+  "definition": null,
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2026-03-18",
+  "status_gesetzt_durch": "Ministerium für Wirtschaft, Industrie, Klimaschutz und Energie des Landes Nordrhein-Westfalen",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 34c GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 802 ZPO vom 01.01.20213",
+      "link": null
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Referenzinformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Versionierung zur Veröffentlichung",
+  "veroeffentlichungsdatum": "2026-03-18",
+  "letzte_aenderung": "2026-03-18T16:37:44Z",
+  "last_update": "2026-12-01T02:54:49.503905Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012654",
+      "fim_version": "1.0.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012783",
+      "fim_version": "1.0.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000014994",
+      "fim_version": "1.0.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S05000001307V1.0.0_2026-08-02-1785691124408.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-08-02-1785691124408.xsd",
+      "upload_time": "2026-08-02T17:18:44.408963Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-05-04-1777904855215.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-05-04-1777904855215.xsd",
+      "upload_time": "2026-05-04T14:27:35.215081Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-04-10-1775811872625.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-04-10-1775811872625.xsd",
+      "upload_time": "2026-04-10T09:04:32.625588Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-03-23-1774281266014.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-03-23-1774281266014.xsd",
+      "upload_time": "2026-03-23T15:54:26.014464Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-03-18-1773845685878.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-03-18-1773845685878.xsd",
+      "upload_time": "2026-03-18T14:54:45.878287Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 83,
+  "datenfeldgruppen_count": 51,
+  "children_count": 5
+}

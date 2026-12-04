@@ -1,0 +1,53 @@
+{
+  "fim_id": "S03000000853",
+  "fim_version": "1.0.0",
+  "domain_tag": "Soziales",
+  "reason": "NI XDF3 silber: Auszahlungsantrag für Zuwendungen",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:55:59.810645+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S03000000853/1.0.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S03000000853/1.0.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S03000000853V1.0.0_2026-08-19-1787142032046.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000000001/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Auszahlungsantrag für Zuwendungen nach dem Zuwendungsrecht",
+  "bezeichnung": "Auszahlungsantrag für Zuwendungen nach dem Zuwendungsrecht",
+  "nummernkreis": "03000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "json_schema_files": [
+    {
+      "filename": "S03000000853V1.0.0_2026-08-19-1787142032046.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000000853V1.0.0_2026-08-19-1787142032046.schema.json",
+      "upload_time": "2026-08-19T12:20:32.046269Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S03000000853V1.0.0_2026-08-19-1787142032510.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S03000000853V1.0.0_2026-08-19-1787142032510.xsd",
+      "upload_time": "2026-08-19T12:20:32.510585Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 169002,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S03000000853V1.0.0_2026-08-19-1787142032046.schema.json",
+  "schema_json_bytes": 12180,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Default-Dokumentsteckbrief"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

@@ -1,0 +1,48 @@
+{
+  "fim_id": "S00000000159",
+  "fim_version": "2.1.0",
+  "domain_tag": "Soziales",
+  "reason": "Bund XDF3 gold: Erstantrag Wohngeld Mietzuschuss (likely large); XDF3 half of a 2/3 pair",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:35:57.742465+01:00",
+  "errors": [
+    "POST converter -> 400: {\"detail\":\"Cannot find code list 'urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat' in XRepository\"}"
+  ],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000000159/2.1.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000000159/2.1.0/xdf",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000001621/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Erstantrag Wohngeld Mietzuschuss",
+  "bezeichnung": "Erstantrag auf Wohngeld - Mietzuschuss  (§ 22 WoGG)",
+  "nummernkreis": "00000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D99000001621",
+  "steckbrief_name": "Erstantrag Wohngeld Mietzuschuss",
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S00000000159V2.1.0_2026-11-30-1796046904024.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000159V2.1.0_2026-11-30-1796046904024.xsd",
+      "upload_time": "2026-11-30T13:55:04.024421Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 1644431,
+  "schema_json_source": "not-offered",
+  "converter_status": 400,
+  "converter_content_type": "application/json",
+  "converter_error_excerpt": "{\"detail\":\"Cannot find code list 'urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat' in XRepository\"}",
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Erstantrag Wohngeld Mietzuschuss"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

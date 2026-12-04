@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "contentStructure": {
+    "data": {
+      "submissionSchema": {
+        "schemaUri": "urn:xoev-de:d-nrw:standard:xsozialbasis_2.2.0#vorgang.transportieren.1000001",
+        "mimeType": "application/xml"
+      },
+      "hash": {
+        "type": "sha512",
+        "content": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+      }
+    },
+    "attachments": [
+      {
+        "attachmentId": "32e522fa-2fde-4893-bcf9-a57c1a07398e",
+        "purpose": "data",
+        "filename": "data.xml",
+        "description": "Fachdatensatz als Anlage",
+        "mimeType": "application/xml",
+        "hash": {
+          "type": "sha512",
+          "content": "246065c584233bf35406872c180f96f05ff9f6d62d3daa830a37e149891ac5dcf533981bf2cdc98a3f06464683d372052f1ffcd2937988f9f59cb325f3518afc"
+        }
+      }
+    ]
+  }
+}

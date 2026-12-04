@@ -1,0 +1,88 @@
+{
+  "fim_id": "S12000007",
+  "fim_version": "1.0",
+  "domain_tag": "Soziales",
+  "reason": "Brandenburg XDF2 silber: Antrag auf Ausbildungsduldung nach § 60c AufenthG",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:57:29.868784+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S12000007/1.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S12000007/1.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-11-25-1764058847416.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D12000001/1.0"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag auf Ausbildungsduldung nach § 60c AufenthG",
+  "bezeichnung": "Antrag auf Ausbildungsduldung",
+  "nummernkreis": "12000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D12000001",
+  "steckbrief_name": "Antrag auf Ausbildungsduldung (nach § 60c AufenthG)",
+  "json_schema_files": [
+    {
+      "filename": "S12000007V1.0_2025-11-25-1764058847416.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-11-25-1764058847416.schema.json",
+      "upload_time": "2025-11-25T08:20:47.416620Z"
+    },
+    {
+      "filename": "S12000007V1.0_2024-02-27-1709032438176.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2024-02-27-1709032438176.schema.json",
+      "upload_time": "2024-02-27T11:13:58.176930Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S12000007V1.0_2026-08-02-1785690256824.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2026-08-02-1785690256824.xsd",
+      "upload_time": "2026-08-02T17:04:16.824077Z"
+    },
+    {
+      "filename": "S12000007V1.0_2026-05-04-1777905488904.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2026-05-04-1777905488904.xsd",
+      "upload_time": "2026-05-04T14:38:08.904676Z"
+    },
+    {
+      "filename": "S12000007V1.0_2026-04-10-1775811251380.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2026-04-10-1775811251380.xsd",
+      "upload_time": "2026-04-10T08:54:11.380339Z"
+    },
+    {
+      "filename": "S12000007V1.0_2025-12-02-1764682497856.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-12-02-1764682497856.xsd",
+      "upload_time": "2025-12-02T13:34:57.856662Z"
+    },
+    {
+      "filename": "S12000007V1.0_2025-11-25-1764058848151.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-11-25-1764058848151.xsd",
+      "upload_time": "2025-11-25T08:20:48.151502Z"
+    },
+    {
+      "filename": "S12000007V1.0_2025-10-16-1760598783059.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-10-16-1760598783059.xsd",
+      "upload_time": "2025-10-16T07:13:03.059935Z"
+    },
+    {
+      "filename": "S12000007V1.0_2024-02-27-1709032438700.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2024-02-27-1709032438700.xsd",
+      "upload_time": "2024-02-27T11:13:58.700943Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 165681,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S12000007V1.0_2025-11-25-1764058847416.schema.json",
+  "schema_json_bytes": 11906,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0",
+      "is_latest": true,
+      "name": "Antrag auf Ausbildungsduldung (nach § 60c AufenthG)"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

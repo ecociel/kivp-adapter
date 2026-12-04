@@ -1,0 +1,157 @@
+{
+  "fim_id": "S05000058",
+  "fim_version": "1.0",
+  "nummernkreis": "05000",
+  "name": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis",
+  "bezeichnung": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis",
+  "beschreibung": "Der vorliegende Dokumentenstreckbrief / das vorliegende Stammdatenschema wurde mit Bezug auf folgende(n) LeiKa-ID(s) erstellt: Bewohnerparkausweis Erteilung (99108001001000) + Bewohnerparkausweis Verlängerung (99108001020000).",
+  "definition": "Bürger können für Ihr Kraftfahrzeug bei der zuständigen Straßenverkehrsbehörde oder zuständigen Gemeinde einen Bewohnerparkausweis beantragen. Der Bewohnerparkausweis gilt nur für ausgewiesene Zonen.\r\nEinen Anspruch auf Erteilung hat, wer in diesen Bereichen gemeldet ist und dort tatsächlich wohnt. Je Bewohner kann nur ein Parkausweis erteilt werden, für ein auf ihn zugelassenes oder dauerhaft genutztes Kraftfahrzeug. Gemeinden können eine Erteilung von bestimmten Voraussetzungen abhängig machen (bspw. dem Hauptwohnsitz). ",
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2021-10-20",
+  "status_gesetzt_durch": "Nancy Bernhardt",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D05000055",
+  "steckbrief_name": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis",
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "Als Rechtsgrundlage dient die Straßenverkehrsordnung § 45 Absatz 1b Nummer 2 Straßenverkehrs-Ordnung (StVO), § 46 Absatz 1 Nummer 11 Straßenverkehrs-Ordnung (StVO) und § 45 der Allgemeine Verwaltungsvorschrift\r\nzur Straßenverkehrs-Ordnung (VwV-StVO). Unter welchen Voraussetzungen Städte und Gemeinden gesonderte Parkgenehmigungen erteilen, ist bei der zuständigen Straßenverkehrsbehörde entsprechenden und jeweiligen Verwaltungen zu erfragen. \r\n\r\n",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": null,
+  "veroeffentlichungsdatum": "2021-05-05",
+  "letzte_aenderung": "2024-01-22T16:53:59.509000Z",
+  "last_update": "2026-08-02T16:43:47.718351Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000281",
+      "fim_version": "1.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S05000058V1.0_2025-11-25-1764059077466.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-11-25-1764059077466.schema.json",
+      "upload_time": "2025-11-25T08:24:37.466667Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-04-22-1745311042921.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-04-22-1745311042921.schema.json",
+      "upload_time": "2025-04-22T08:37:22.921656Z"
+    },
+    {
+      "filename": "S05000058V1.0_2024-01-22-1705942446734.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2024-01-22-1705942446734.schema.json",
+      "upload_time": "2024-01-22T16:54:06.734965Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S05000058V1.0_2026-08-02-1785689027717.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2026-08-02-1785689027717.xsd",
+      "upload_time": "2026-08-02T16:43:47.717230Z"
+    },
+    {
+      "filename": "S05000058V1.0_2026-05-04-1777904905000.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2026-05-04-1777904905000.xsd",
+      "upload_time": "2026-05-04T14:28:25.000490Z"
+    },
+    {
+      "filename": "S05000058V1.0_2026-04-10-1775811967270.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2026-04-10-1775811967270.xsd",
+      "upload_time": "2026-04-10T09:06:07.270064Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-12-02-1764682782126.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-12-02-1764682782126.xsd",
+      "upload_time": "2025-12-02T13:39:42.126312Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-11-25-1764059077941.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-11-25-1764059077941.xsd",
+      "upload_time": "2025-11-25T08:24:37.941182Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-10-16-1760599031489.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-10-16-1760599031489.xsd",
+      "upload_time": "2025-10-16T07:17:11.489992Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-04-22-1745311043299.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-04-22-1745311043299.xsd",
+      "upload_time": "2025-04-22T08:37:23.299303Z"
+    },
+    {
+      "filename": "S05000058V1.0_2024-01-22-1705942447221.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2024-01-22-1705942447221.xsd",
+      "upload_time": "2024-01-22T16:54:07.221147Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S05000058V1.0_2024-01-22-1705942446001.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2024-01-22-1705942446001.xdf2.xml",
+      "upload_time": "2024-01-22T16:54:06.001674Z",
+      "code_lists": [
+        {
+          "id": 1653,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1653/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Halterdaten_0.1",
+          "is_external": false
+        },
+        {
+          "id": 1654,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1654/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Art des Antrags (kurz)_0.1",
+          "is_external": false
+        },
+        {
+          "id": 1655,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1655/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Parkgenehmigung (Dauer)_0.1",
+          "is_external": false
+        },
+        {
+          "id": 1656,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1656/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2020-05-11",
+          "is_external": false
+        },
+        {
+          "id": 1657,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1657/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:Bestätigung_2022-02-21",
+          "is_external": false
+        },
+        {
+          "id": 1658,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/1658/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "urn:de:fim:codeliste:zustimmung_2021-01-11",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 31,
+  "datenfeldgruppen_count": 8,
+  "children_count": 6
+}

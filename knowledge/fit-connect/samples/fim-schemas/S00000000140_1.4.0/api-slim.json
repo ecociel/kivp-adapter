@@ -1,0 +1,93 @@
+{
+  "fim_id": "S00000000140",
+  "fim_version": "1.4.0",
+  "nummernkreis": "00000",
+  "name": "Verpflichtungserklärung Aufenthaltserlaubnis",
+  "bezeichnung": "Verpflichtungserklärung",
+  "beschreibung": null,
+  "definition": null,
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2026-11-05",
+  "status_gesetzt_durch": "BMI, Ref. M3",
+  "gueltig_ab": "2019-10-01",
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000001765",
+  "steckbrief_name": "Verpflichtungserklärung Aufenthaltserlaubnis",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 66 AufenthG v. 17.02.2020",
+      "link": "https://www.gesetze-im-internet.de/aufenthg_2004/__66.html"
+    },
+    {
+      "text": "§ 67 AufenthG v. 17.02.2020",
+      "link": "https://www.gesetze-im-internet.de/aufenthg_2004/__67.html"
+    },
+    {
+      "text": "§ 68 AufenthG v. 17.02.2020",
+      "link": "https://www.gesetze-im-internet.de/aufenthg_2004/__68.html"
+    },
+    {
+      "text": "§ 95 AufenthG v. 17.02.2020",
+      "link": "https://www.gesetze-im-internet.de/aufenthg_2004/__95.html"
+    },
+    {
+      "text": "Nr. 66 AllgVwV zum AufenthG v. 26.10.2009",
+      "link": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_26102009_MI31284060.htm"
+    },
+    {
+      "text": "Nr. 68 AllgVwV zum AufenthG v. 26.10.2009",
+      "link": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_26102009_MI31284060.htm"
+    },
+    {
+      "text": "Bundeseinheitliches Merkblatt zur Verwendung des bundeseinheitlichen Formulars der Verpflichtungserklärung zu § 68 i. V. m. § 66 Abs. 2 und § 67 AufenthG v. 02.05.2018",
+      "link": "https://www.nuernberg.de/imperia/md/auslaenderbehoerde/dokumente/verpflichtungserklaerung/merkblatt_bmi_deutsch.pdf"
+    },
+    {
+      "text": "Bundeseinheitliches Formular der Verpflichtungserklärung v. 21.02.2019",
+      "link": null
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Stamminformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Neue Version aufgrund der Anpassung von Metadaten",
+  "veroeffentlichungsdatum": "2026-11-05",
+  "letzte_aenderung": "2026-11-05T17:01:44Z",
+  "last_update": "2026-12-01T02:44:37.221775Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000001587",
+      "fim_version": "1.4.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S00000000140V1.4.0_2026-11-05-1793898148952.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000140V1.4.0_2026-11-05-1793898148952.schema.json",
+      "upload_time": "2026-11-05T17:02:28.952807Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000140V1.4.0_2026-11-05-1793898149733.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000140V1.4.0_2026-11-05-1793898149733.xsd",
+      "upload_time": "2026-11-05T17:02:29.733685Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 42,
+  "datenfeldgruppen_count": 21,
+  "children_count": 11
+}

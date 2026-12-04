@@ -1,0 +1,146 @@
+{
+  "fim_id": "S05000001296",
+  "fim_version": "3.2.0",
+  "nummernkreis": "05000",
+  "name": "Anzeige der Gewerbeanmeldung",
+  "bezeichnung": "Anzeige der Gewerbeanmeldung",
+  "beschreibung": null,
+  "definition": "Eine Gewerbeanmeldung ist immer dann notwendig, wenn Sie einen stehenden Gewerbebetrieb beginnen. Die Gewerbeanmeldung ist gleichzeitig mit dem Beginn des Betriebs vorzunehmen. Die Anzeigepflicht besteht nur, wenn es sich um eine gewerbliche Tätigkeit handelt. Der Zweck der Anmeldung eines Gewerbes ist, der zuständigen Behörde die Überwachung der Gewerbeausübung sowie statistische Erhebungen zu ermöglichen.",
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2026-11-05",
+  "status_gesetzt_durch": "Ministerium für Wirtschaft, Industrie, Klimaschutz und Energie des Landes Nordrhein-Westfalen",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "Anlage 1 Nr. 1 GewAnzV vom 11.12.2024",
+      "link": null
+    },
+    {
+      "text": "Anlage 1 Nr. 2 GewAnzV vom 11.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 14 GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 8a HGB",
+      "link": null
+    },
+    {
+      "text": "§ 11 GewO vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 705 BGB",
+      "link": null
+    },
+    {
+      "text": "§ 15 GewO  vom 22.02.1999",
+      "link": null
+    },
+    {
+      "text": "Anlage 1 GewAnzV vom 11.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 11GewO v. 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 11 (1) S. 2 Nr. 4 GewO  vom 27.12.2024",
+      "link": null
+    },
+    {
+      "text": "§ 8b HGB",
+      "link": null
+    },
+    {
+      "text": "§ 706 BGB",
+      "link": null
+    },
+    {
+      "text": "§ 707 BGB",
+      "link": null
+    },
+    {
+      "text": "§ 15 GewO vom 27.12.2024",
+      "link": null
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Referenzinformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Austausch einer veralteten Codeliste im Datenfeld F05000017509 \"Angaben Unfallsversicherungsträger\"",
+  "veroeffentlichungsdatum": "2026-10-28",
+  "letzte_aenderung": "2026-11-05T09:46:20Z",
+  "last_update": "2026-12-01T02:57:19.861857Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012308",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012380",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012381",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012382",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012535",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012536",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012537",
+      "fim_version": "3.2.0"
+    },
+    {
+      "namespace": "baukasten",
+      "fim_id": "R05000012544",
+      "fim_version": "3.2.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S05000001296V3.2.0_2026-10-28-1793179849129.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001296V3.2.0_2026-10-28-1793179849129.xsd",
+      "upload_time": "2026-10-28T09:30:49.129002Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 81,
+  "datenfeldgruppen_count": 36,
+  "children_count": 10
+}

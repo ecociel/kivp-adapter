@@ -1,0 +1,73 @@
+{
+  "fim_id": "S00000000313",
+  "fim_version": "1.2.0",
+  "nummernkreis": "00000",
+  "name": "Anzeige Meldung Kinderreisepass",
+  "bezeichnung": "Meldung bei Verlust und Wiederauffinden des Kinderpasses",
+  "beschreibung": null,
+  "definition": null,
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2026-11-05",
+  "status_gesetzt_durch": "BMI DV I 4",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000001697",
+  "steckbrief_name": "Anzeige Meldung Kinderreisepass",
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 27 PAuswG v. 18.06.2009",
+      "link": "https://www.gesetze-im-internet.de/pauswg/__27.html"
+    },
+    {
+      "text": "§ 1 PAuswG v. 18.06.2009",
+      "link": "https://www.gesetze-im-internet.de/pauswg/__1.html"
+    },
+    {
+      "text": "§ 5 PAuswG v. 18.06.2009",
+      "link": "https://www.gesetze-im-internet.de/pauswg/__5.html"
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Stamminformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Bundesrepublik"
+    }
+  ],
+  "versionshinweis": "Neue Version aufgrund der Anpassung von Metadaten",
+  "veroeffentlichungsdatum": "2026-11-05",
+  "letzte_aenderung": "2026-11-05T16:57:14Z",
+  "last_update": "2026-12-01T02:46:38.171025Z",
+  "is_latest": true,
+  "regeln": [
+    {
+      "namespace": "baukasten",
+      "fim_id": "R00000002386",
+      "fim_version": "1.2.0"
+    }
+  ],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S00000000313V1.2.0_2026-11-05-1793897840270.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000313V1.2.0_2026-11-05-1793897840270.schema.json",
+      "upload_time": "2026-11-05T16:57:20.270438Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000313V1.2.0_2026-11-05-1793897840862.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000313V1.2.0_2026-11-05-1793897840862.xsd",
+      "upload_time": "2026-11-05T16:57:20.862319Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 36,
+  "datenfeldgruppen_count": 18,
+  "children_count": 5
+}

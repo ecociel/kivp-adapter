@@ -1,0 +1,80 @@
+{
+  "fim_id": "S02000000112",
+  "fim_version": "1.0.0",
+  "nummernkreis": "02000",
+  "name": "Antrag Erlaubnis Erteilung zum gemeinschaftlichen Eigenanbau und Weitergabe von Cannabis in Anbauvereinigungen",
+  "bezeichnung": "Antrag Cannabis-Anbau in Anbauvereinigungen",
+  "beschreibung": "Originalwerte der XDF2-Datei:\n\t\t\t\tID: S17000799\n\t\t\t\tStatus: aktiv\n\t\t\t\tZusätzliche intern übergebene Werte:\n\t\t\t\tZugeordneter Dokumentsteckbrief: D17000669Erlaubnis zum Gemeinschaftlichen Eigenanbau und Weitergabe von Cannabis in Anbauvereinigungen Erteilung\n\t\t\t\tLetzte Version: S17000799V0.4",
+  "definition": null,
+  "freigabe_status": 5,
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "status_gesetzt_am": "2024-11-21",
+  "status_gesetzt_durch": "Behörde für Justiz und Verbraucherschutz Hamburg",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D99000000039",
+  "steckbrief_name": null,
+  "xdf_version": "3.0.0",
+  "bezug": [
+    {
+      "text": "§ 11 (4) CanG vom 20.06.2024",
+      "link": "https://www.gesetze-im-internet.de/kcang/__11.html"
+    },
+    {
+      "text": "§ 12 (1) CanG vom 20.06.2024",
+      "link": "https://www.gesetze-im-internet.de/kcang/__12.html"
+    },
+    {
+      "text": "§ 22 (1) CanG vom 20.06.2024",
+      "link": "https://www.gesetze-im-internet.de/kcang/__22.html"
+    },
+    {
+      "text": "§ 23 (4) CanG vom 20.06.2024",
+      "link": "https://www.gesetze-im-internet.de/kcang/__23.html"
+    }
+  ],
+  "stichwort": [
+    {
+      "uri": "Detaillierungsstufe",
+      "value": "Stamminformation"
+    },
+    {
+      "uri": "Anwendungsgebiet",
+      "value": "Freie und Hansestadt Hamburg"
+    },
+    {
+      "uri": "Freitext",
+      "value": "CanG"
+    }
+  ],
+  "versionshinweis": "2024-11-21",
+  "veroeffentlichungsdatum": "2026-06-29",
+  "letzte_aenderung": "2024-11-21T12:09:23Z",
+  "last_update": "2026-12-01T02:50:39.531351Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S02000000112V1.0.0_2026-06-29-1782722795898.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S02000000112V1.0.0_2026-06-29-1782722795898.schema.json",
+      "upload_time": "2026-06-29T08:46:35.898260Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S02000000112V1.0.0_2026-08-02-1785690729996.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S02000000112V1.0.0_2026-08-02-1785690729996.xsd",
+      "upload_time": "2026-08-02T17:12:09.996461Z"
+    },
+    {
+      "filename": "S02000000112V1.0.0_2026-06-29-1782722796568.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S02000000112V1.0.0_2026-06-29-1782722796568.xsd",
+      "upload_time": "2026-06-29T08:46:36.568352Z"
+    }
+  ],
+  "uploads": [],
+  "datenfelder_count": 30,
+  "datenfeldgruppen_count": 12,
+  "children_count": 7
+}

@@ -1,0 +1,67 @@
+{
+  "fim_id": "S02000000030",
+  "fim_version": "2.0.0",
+  "domain_tag": "Soziales",
+  "reason": "Hamburg XDF3 silber: Zustimmung Kündigung schwerbehinderter Menschen",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:37:22.597256+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S02000000030/2.0.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S02000000030/2.0.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S02000000030V2.0.0_2026-10-16-1792162131214.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000001197/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag Erteilung Zustimmung Kündigung schwerbehinderter Menschen",
+  "bezeichnung": "RDS: Zustimmung zur Kündigung schwerbehinderter Menschen Erteilung",
+  "nummernkreis": "02000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D99000001197",
+  "steckbrief_name": "Antrag Erteilung Zustimmung Kündigung schwerbehinderten Menschen",
+  "json_schema_files": [
+    {
+      "filename": "S02000000030V2.0.0_2026-10-16-1792162131214.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S02000000030V2.0.0_2026-10-16-1792162131214.schema.json",
+      "upload_time": "2026-10-16T14:48:51.214274Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S02000000030V2.0.0_2026-10-16-1792162132626.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S02000000030V2.0.0_2026-10-16-1792162132626.xsd",
+      "upload_time": "2026-10-16T14:48:52.626079Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 970113,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S02000000030V2.0.0_2026-10-16-1792162131214.schema.json",
+  "schema_json_bytes": 39057,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Antrag Erteilung Zustimmung Kündigung schwerbehinderten Menschen"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [
+    {
+      "process": {
+        "id": "99015005001000",
+        "version": "01.00.00",
+        "detaillierungsstufe": "101",
+        "name": "Antrag Zustimmung zur Kündigung schwerbehinderter Menschen bearbeiten",
+        "freigabe_status": 5,
+        "verwaltungspolitische_kodierung": "17"
+      },
+      "leistungsschluessel": "99015005001000"
+    }
+  ],
+  "leistungsschluessel": [
+    "99015005001000"
+  ]
+}

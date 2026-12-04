@@ -1,0 +1,75 @@
+{
+  "$schema": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "contentStructure": {
+    "data": {
+      "submissionSchema": {
+        "schemaUri": "https://schema.fitko.de/fim/s00123456_7.8.schema.json",
+        "mimeType": "application/json"
+      },
+      "hash": {
+        "type": "sha512",
+        "content": "db6e06452fd56c06e3b98b2af69393b7619672868f38ec4a185cc2b440d7e2b536858209f79253f2802a5899e49aee80a2a405b77e02de25dd08a837fe901d72"
+      }
+    },
+    "attachments": [
+      {
+        "attachmentId": "8a603c7a-ce54-45d1-90a7-bbeae09c5e50",
+        "purpose": "form",
+        "mimeType": "application/pdf",
+        "hash": {
+          "type": "sha512",
+          "content": "c02b84b1cde00211f61d484cfc69feaf7f51878aa75c59e6948093942ea5164026ed4daadc5c2c57a15acbda9e09ec51690f80f5b2152d1c0e4ca37cd53a023a"
+        }
+      },
+      {
+        "attachmentId": "706f5a33-c019-4062-bd21-23b3e72a4d09",
+        "purpose": "attachment",
+        "mimeType": "application/pdf",
+        "filename": "Kopie Personalausweis Ezb 1",
+        "hash": {
+          "type": "sha512",
+          "content": "8a6fa8ea7674be23b7c6ccad9dda0b7a5e974e4eb7d657ea1a23df006823b9e7bbec604aba7ba64fa45c6dea4a3da37e445dcb4228c4e52db025d2e040c6b5d7"
+        },
+        "signature": {
+          "signatureFormat": "cms",
+          "detachedSignature": false
+        }
+      },
+      {
+        "attachmentId": "d0433493-6ee0-4e03-97d9-e4016a43a327",
+        "purpose": "attachment",
+        "mimeType": "application/pdf",
+        "description": "Eine Kopie eines Personalausweises, Vorder- und Rückseite.",
+        "filename": "Personalausweis Ezb 2",
+        "hash": {
+          "type": "sha512",
+          "content": "4feebc7e0c5017d1e3d4a6f69589f8925c484b3e19ba981d669ec3f3be0e3166e19a4e74934c94b58e4e0170ae6d729e66bd53a2329953bf4f70dd810004a2ac"
+        }
+      }
+    ]
+  },
+  "paymentInformation": {
+    "transactionUrl": "https://payment.bundesland.zzzz/api/v1/paymenttransaction/12002312/MELD-ANT-FORM-4711/2ec6dad2-5606-4a85-82bc-19521ed5e192",
+    "transactionRedirectUrl": "https://portal.bundesland.zzzz/ui/doPayment/2ec6dad2-5606-4a85-82bc-19521ed5e192-CHECKSUM",
+    "transactionReference": "KA-2021-5678",
+    "transactionId": "2ec6dad2-5606-4a85-82bc-19521ed5e192",
+    "paymentMethod": "PAYPAL",
+    "status": "BOOKED"
+  },
+  "publicServiceType": {
+    "name": "Kindergeld",
+    "identifier": "urn:de:fim:leika:leistung:99041008000000"
+  },
+  "additionalReferenceInfo": {
+    "zustimmungZumDigitalenBescheid": true
+  },
+  "author": {
+    "name": "Kindergeld-Platform Niedersachsen",
+    "description": "Hier wird die Platform beschrieben",
+    "product": {
+      "name": "KinderKlick",
+      "version": "1.0.1",
+      "manufacturer": "Software Hersteller XYZ"
+    }
+  }
+}

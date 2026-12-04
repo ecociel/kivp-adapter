@@ -1,0 +1,66 @@
+{
+  "$schema": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "contentStructure": {
+    "data": {
+      "submissionSchema": {
+        "schemaUri": "https://schema.fitko.de/fim/s03000025_1.1.schema.json",
+        "mimeType": "application/json"
+      },
+      "hash": {
+        "type": "sha512",
+        "content": "145d2d45b6e3ad0db6b8a7ebfc302928adbb87dcbed650970c2a639feb66f09b2d8d43c966b854788c2a83b653fe9d17a23daa4b2a20d1098ba766a8f0c1dc3a"
+      }
+    },
+    "attachments": [
+      {
+        "filename": "file_91571892B610A9E3556491BCC6844BAD582.jpg",
+        "purpose": "attachment",
+        "attachmentId": "82050376-a506-4d25-8fad-ebfbb74e2f10",
+        "description": "Passbild (F99000582)",
+        "mimeType": "image/jpeg",
+        "hash": {
+          "type": "sha512",
+          "content": "49487dba4fd7aae515894b5b687110cdcd547d3aa845c2f1b6fed1557608ecc9f6e582fccfafa70354283eaf66386b463976eaa979be400811b1022b7f1f2f72"
+        }
+      },
+      {
+        "filename": "file_403672D5970CD33C9E0AE12D2B38FE07393.png",
+        "purpose": "attachment",
+        "attachmentId": "45413e64-6635-4836-a46f-162e5abe6731",
+        "description": "Nachweis über vorherige Antragsstellungen bei Berufsgenossenschaften oder Behörden (G03000159.G03000161.G03000158.F99000393)",
+        "mimeType": "image/png",
+        "hash": {
+          "type": "sha512",
+          "content": "4c788237b3efe1807ac0a9ab159be4f2c544040e1c0e8ca9aa0e20206405d146a5fe3382c6ee08225101f7aa7e69f846d83d0b1baaa700f0c2c5db12bc5fb3fc"
+        }
+      },
+      {
+        "filename": "file_846E243838246ADCD66E4372EE60616D374.pdf",
+        "purpose": "attachment",
+        "attachmentId": "36a6f99b-b251-40b3-b20f-d32af8108351",
+        "description": "Nachweis/Kopie Unterschriebene Schweigepflichtsentbindung (G03000221.G99000373.F99000374)",
+        "mimeType": "application/pdf",
+        "hash": {
+          "type": "sha512",
+          "content": "8ea2decd812f253936370129afcf57443bd4b1aa30ff0e14115dc522b1bd551ba386c35c66bd5814f0dd5dbec2fcf55b026759a585c38cfc06777ad7ef26ce65"
+        },
+        "signature": {
+          "signatureFormat": "pdf",
+          "detachedSignature": false
+        }
+      }
+    ]
+  },
+  "paymentInformation": {
+    "transactionUrl": "https://payment.bundesland.zzzz/api/v1/paymenttransaction/12002312/MELD-ANT-FORM-4711/2ec6dad2-5606-4a85-82bc-19521ed5e192",
+    "transactionReference": "KA-2021-5678",
+    "transactionId": "2ec6dcc2-5606-4a95-82bc-19521fd5e192",
+    "paymentMethod": "CREDITCARD",
+    "status": "BOOKED"
+  },
+  "publicServiceType": {
+    "identifier": "urn:de:fim:leika:leistung:99015004037000",
+    "name": "Antrag auf Feststellung einer Behinderung und Zuerkennung von Merkzeichen",
+    "description": "Menschen, die körperliche, seelische, geistige oder Sinnesbeeinträchtigungen haben, die sie über mindestens 6 Monate an der gleichberechtigten Teilhabe an der Gesellschaft hindern, können einen Antrag auf Feststellung einer Behinderung nach dem Sozialgesetzbuch - Neuntes Buch (SGB IX ) stellen. Das Landesamt für Soziales, Jugend und Familie prüft den Grad der Behinderung (GdB) und erteilt ab einem GdB von 20 einen Feststellungsbescheid. Als Nachweis der Behinderung kann dann ein Schwerbehindertenausweis ausgestellt werden. Dieser wird ausgestellt, wenn der festgestellte GdB wenigstens 50 beträgt. Werden zudem bestimmte gesundheitliche Merkmale festgestellt (z.B. Blindheit, Hör- oder Bewegungseinschränkungen) können Merkzeichen in den Schwerbehindertenausweis eingetragen werden. Diese Merkzeichen berechtigen zur Inanspruchnahme von Nachteilsausgleichen zum Beispiel steuerliche Vorteile oder unentgeltliche Beförderung mit Bus und Bahn und werden im Schwerbehindertenausweis mit aufgeführt. \r\n\r\nFür die Antragsstellung benötigen Sie Informationen zur betroffenen Person sowie ggf. zu vertretenden Personen, die den Antrag stellvertretend für die betroffene Person stellen. Für die Bearbeitung sind im Weiteren Informationen zu bisherigen Antragsstellungen auf Feststellung einer Behinderung, Rentenanträge, Pflegegrade sowie dauerhafte gesundheitliche Beeinträchtigungen und ärztliche Behandlungen erforderlich. Nähere Informationen können Sie dem beigefügten [Merkblatt zum Antrag nach dem Sozialgesetzbuch - Neuntes Buch - SGB IX (PDF)](https://soziales.niedersachsen.de/download/160332/Merkblatt_zum_Antrag_nach_dem_Sozialgesetzbuch_-_Neuntes_Buch_-_SGB_IX_.pdf \"Merkblatt zum Antrag nach dem Sozialgesetzbuch - Neuntes Buch - SGB IX (PDF, externe Seite)\") entnehmen.\r\n\r\nÜber die Online-Ausweisfunktion Ihres Personalausweises können Sie sich im Laufe des Antrags außerdem digital ausweisen. Hierfür können Sie den neuen Personalausweis, der einen Chip enthält und die Identifikation im Internet sicherstellen kann, verwenden.\r\n\r\n\r\n* Ihren Personalausweis mit eingeschalteter Online-Ausweisfunktion\r\n* Ihre 6-stellige PIN\r\n* Ein geeignetes Smartphone oder einen Kartenleser  \r\n* Die AusweisApp des Bundes\r\n\r\nWeitere Informationen zur AusweisApp finden Sie auf der [Homepage der AusweisApp](https://www.ausweisapp.bund.de/ausweisapp2/ \"Homepage der AusweisApp (externe Seite)\").\r\n\r\n**Sie haben die Möglichkeit Anlagen im Antrag hochzuladen oder in Kopie an die Zentrale Postanschrift des Niedersächsischen Landesamt für Soziales, Jugend und Familie in 31120 Hildesheim übersenden. Bitte versehen Sie Ihre Unterlagen beim Versenden per Post mit Ihrem Aktenzeichen und übersenden Sie bis auf Fotos bitte nur Fotokopien und keine Originale, da diese im Zuge der Digitalisierung vernichtet werden.**"
+  }
+}

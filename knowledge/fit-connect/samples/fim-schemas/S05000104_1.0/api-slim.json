@@ -1,0 +1,175 @@
+{
+  "fim_id": "S05000104",
+  "fim_version": "1.0",
+  "nummernkreis": "05000",
+  "name": "Bauvorbescheid Erteilung ",
+  "bezeichnung": "Baugenehmigungsverfahren § 65 BauO NRW 2018  ",
+  "beschreibung": "99012008001000\tBaugenehmigung Erteilung",
+  "definition": "99012010001000\tBauvorbescheid Erteilung",
+  "freigabe_status": 6,
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "status_gesetzt_am": "2021-06-17",
+  "status_gesetzt_durch": "PICTURE GmbH",
+  "gueltig_ab": null,
+  "gueltig_bis": null,
+  "steckbrief_id": "D05000067",
+  "steckbrief_name": "Baugenehmigung Erteilung",
+  "xdf_version": "2.0",
+  "bezug": [
+    {
+      "text": "§ 65 BauO NRW 2018  ",
+      "link": null
+    }
+  ],
+  "stichwort": [],
+  "versionshinweis": null,
+  "veroeffentlichungsdatum": "2021-06-17",
+  "letzte_aenderung": "2024-01-22T17:04:01.929000Z",
+  "last_update": "2026-08-02T16:43:42.268208Z",
+  "is_latest": true,
+  "regeln": [],
+  "relation": [],
+  "json_schema_files": [
+    {
+      "filename": "S05000104V1.0_2025-11-25-1764059109719.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2025-11-25-1764059109719.schema.json",
+      "upload_time": "2025-11-25T08:25:09.719228Z"
+    },
+    {
+      "filename": "S05000104V1.0_2025-04-22-1745311073550.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2025-04-22-1745311073550.schema.json",
+      "upload_time": "2025-04-22T08:37:53.550933Z"
+    },
+    {
+      "filename": "S05000104V1.0_2024-01-22-1705943082374.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2024-01-22-1705943082374.schema.json",
+      "upload_time": "2024-01-22T17:04:42.374437Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S05000104V1.0_2026-08-02-1785689022265.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2026-08-02-1785689022265.xsd",
+      "upload_time": "2026-08-02T16:43:42.265588Z"
+    },
+    {
+      "filename": "S05000104V1.0_2026-05-04-1777904936491.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2026-05-04-1777904936491.xsd",
+      "upload_time": "2026-05-04T14:28:56.491081Z"
+    },
+    {
+      "filename": "S05000104V1.0_2026-04-10-1775812035087.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2026-04-10-1775812035087.xsd",
+      "upload_time": "2026-04-10T09:07:15.087557Z"
+    },
+    {
+      "filename": "S05000104V1.0_2025-12-02-1764682818410.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2025-12-02-1764682818410.xsd",
+      "upload_time": "2025-12-02T13:40:18.410681Z"
+    },
+    {
+      "filename": "S05000104V1.0_2025-11-25-1764059110467.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2025-11-25-1764059110467.xsd",
+      "upload_time": "2025-11-25T08:25:10.467686Z"
+    },
+    {
+      "filename": "S05000104V1.0_2025-10-16-1760599067098.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2025-10-16-1760599067098.xsd",
+      "upload_time": "2025-10-16T07:17:47.098983Z"
+    },
+    {
+      "filename": "S05000104V1.0_2025-04-22-1745311074235.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2025-04-22-1745311074235.xsd",
+      "upload_time": "2025-04-22T08:37:54.235710Z"
+    },
+    {
+      "filename": "S05000104V1.0_2024-01-22-1705943083155.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2024-01-22-1705943083155.xsd",
+      "upload_time": "2024-01-22T17:04:43.155338Z"
+    }
+  ],
+  "uploads": [
+    {
+      "filename": "S05000104V1.0_2024-01-22-1705943081060.xdf2.xml",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000104V1.0_2024-01-22-1705943081060.xdf2.xml",
+      "upload_time": "2024-01-22T17:04:41.060469Z",
+      "code_lists": [
+        {
+          "id": 3061,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3061/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Bodennutzungsart_0.1",
+          "is_external": false
+        },
+        {
+          "id": 3062,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3062/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Gebäudeklassen (§ 2 Absatz 3 BauO NRW 2018)_1",
+          "is_external": false
+        },
+        {
+          "id": 3063,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3063/genericode.xml",
+          "short_name": null,
+          "long_name": "REG.Rechtsform",
+          "genericode_canonical_version_uri": "urn:xoev-de:xjustiz:codeliste:reg.rechtsform_2.0",
+          "is_external": false
+        },
+        {
+          "id": 3064,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3064/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Baubeschreibung Trinkwasserversorgung_1",
+          "is_external": false
+        },
+        {
+          "id": 3065,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3065/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Art der Bindung_1",
+          "is_external": false
+        },
+        {
+          "id": 3066,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3066/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Flächenart_0.1",
+          "is_external": false
+        },
+        {
+          "id": 3067,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3067/genericode.xml",
+          "short_name": null,
+          "long_name": "Codeliste Staat aus der Staats- und Gebietssystematik des Statistischen Bundesamtes",
+          "genericode_canonical_version_uri": "urn:de:bund:destatis:bevoelkerungsstatistik:schluessel:staat_2020-05-11",
+          "is_external": false
+        },
+        {
+          "id": 3068,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3068/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Art der Arbeitskräfte_0.1",
+          "is_external": false
+        },
+        {
+          "id": 3069,
+          "url": "https://schema.fim.fitko.net/immutable/code-lists/3069/genericode.xml",
+          "short_name": null,
+          "long_name": null,
+          "genericode_canonical_version_uri": "Gehaltene Tierart_0.1",
+          "is_external": false
+        }
+      ]
+    }
+  ],
+  "datenfelder_count": 241,
+  "datenfeldgruppen_count": 80,
+  "children_count": 15
+}

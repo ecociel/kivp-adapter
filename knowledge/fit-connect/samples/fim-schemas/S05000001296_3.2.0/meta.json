@@ -1,0 +1,48 @@
+{
+  "fim_id": "S05000001296",
+  "fim_version": "3.2.0",
+  "domain_tag": "Gewerbe",
+  "reason": "NRW XDF3 silber: Anzeige der Gewerbeanmeldung",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:56:24.907240+01:00",
+  "errors": [
+    "POST converter -> 413: <html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n"
+  ],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S05000001296/3.2.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S05000001296/3.2.0/xdf",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000000001/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Anzeige der Gewerbeanmeldung",
+  "bezeichnung": "Anzeige der Gewerbeanmeldung",
+  "nummernkreis": "05000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S05000001296V3.2.0_2026-10-28-1793179849129.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001296V3.2.0_2026-10-28-1793179849129.xsd",
+      "upload_time": "2026-10-28T09:30:49.129002Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 18418921,
+  "schema_json_source": "not-offered",
+  "converter_status": 413,
+  "converter_content_type": "text/html",
+  "converter_error_excerpt": "<html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n",
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Default-Dokumentsteckbrief"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

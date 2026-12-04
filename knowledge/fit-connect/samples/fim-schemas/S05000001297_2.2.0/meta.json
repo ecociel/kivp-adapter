@@ -1,0 +1,68 @@
+{
+  "fim_id": "S05000001297",
+  "fim_version": "2.2.0",
+  "domain_tag": "Gewerbe",
+  "reason": "NRW XDF3 silber: Anzeige der Gewerbeummeldung",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:56:32.023146+01:00",
+  "errors": [
+    "POST converter -> 413: <html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n"
+  ],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S05000001297/2.2.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S05000001297/2.2.0/xdf",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000000001/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Anzeige der Gewerbeummeldung",
+  "bezeichnung": "Gewerbeummeldung",
+  "nummernkreis": "05000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S05000001297V2.2.0_2026-08-02-1785691405601.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-08-02-1785691405601.xsd",
+      "upload_time": "2026-08-02T17:23:25.601957Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2026-05-04-1777904851898.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-05-04-1777904851898.xsd",
+      "upload_time": "2026-05-04T14:27:31.898009Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2026-04-10-1775811864053.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-04-10-1775811864053.xsd",
+      "upload_time": "2026-04-10T09:04:24.053835Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2026-03-23-1774281261380.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2026-03-23-1774281261380.xsd",
+      "upload_time": "2026-03-23T15:54:21.380442Z"
+    },
+    {
+      "filename": "S05000001297V2.2.0_2025-12-10-1765375233172.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001297V2.2.0_2025-12-10-1765375233172.xsd",
+      "upload_time": "2025-12-10T14:00:33.172893Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 18627890,
+  "schema_json_source": "not-offered",
+  "converter_status": 413,
+  "converter_content_type": "text/html",
+  "converter_error_excerpt": "<html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n",
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Default-Dokumentsteckbrief"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

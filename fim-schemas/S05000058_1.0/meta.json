@@ -1,0 +1,98 @@
+{
+  "fim_id": "S05000058",
+  "fim_version": "1.0",
+  "domain_tag": "Kfz",
+  "reason": "NRW XDF2 silber: Bewohnerparkausweis",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:38:29.002496+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S05000058/1.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S05000058/1.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-11-25-1764059077466.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D05000055/1.0"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis",
+  "bezeichnung": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis",
+  "nummernkreis": "05000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D05000055",
+  "steckbrief_name": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis",
+  "json_schema_files": [
+    {
+      "filename": "S05000058V1.0_2025-11-25-1764059077466.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-11-25-1764059077466.schema.json",
+      "upload_time": "2025-11-25T08:24:37.466667Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-04-22-1745311042921.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-04-22-1745311042921.schema.json",
+      "upload_time": "2025-04-22T08:37:22.921656Z"
+    },
+    {
+      "filename": "S05000058V1.0_2024-01-22-1705942446734.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2024-01-22-1705942446734.schema.json",
+      "upload_time": "2024-01-22T16:54:06.734965Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S05000058V1.0_2026-08-02-1785689027717.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2026-08-02-1785689027717.xsd",
+      "upload_time": "2026-08-02T16:43:47.717230Z"
+    },
+    {
+      "filename": "S05000058V1.0_2026-05-04-1777904905000.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2026-05-04-1777904905000.xsd",
+      "upload_time": "2026-05-04T14:28:25.000490Z"
+    },
+    {
+      "filename": "S05000058V1.0_2026-04-10-1775811967270.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2026-04-10-1775811967270.xsd",
+      "upload_time": "2026-04-10T09:06:07.270064Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-12-02-1764682782126.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-12-02-1764682782126.xsd",
+      "upload_time": "2025-12-02T13:39:42.126312Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-11-25-1764059077941.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-11-25-1764059077941.xsd",
+      "upload_time": "2025-11-25T08:24:37.941182Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-10-16-1760599031489.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-10-16-1760599031489.xsd",
+      "upload_time": "2025-10-16T07:17:11.489992Z"
+    },
+    {
+      "filename": "S05000058V1.0_2025-04-22-1745311043299.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-04-22-1745311043299.xsd",
+      "upload_time": "2025-04-22T08:37:23.299303Z"
+    },
+    {
+      "filename": "S05000058V1.0_2024-01-22-1705942447221.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2024-01-22-1705942447221.xsd",
+      "upload_time": "2024-01-22T16:54:07.221147Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 63063,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S05000058V1.0_2025-11-25-1764059077466.schema.json",
+  "schema_json_bytes": 8731,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0",
+      "is_latest": true,
+      "name": "Antrag auf Erteilung / Verlängerung Bewohnerparkausweis"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

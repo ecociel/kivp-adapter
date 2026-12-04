@@ -1,0 +1,98 @@
+{
+  "fim_id": "S05000080",
+  "fim_version": "1.0",
+  "domain_tag": "Bau",
+  "reason": "NRW XDF2 gold: Baugenehmigung Erteilung § 65 BauO NRW",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:56:09.658348+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S05000080/1.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S05000080/1.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-11-25-1764059089505.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D05000067/1.0"
+  },
+  "schema_api_status": 200,
+  "name": "Baugenehmigung Erteilung § 65 BauO NRW 2018  ",
+  "bezeichnung": "Baugenehmigungsverfahren § 65 BauO NRW 2018  ",
+  "nummernkreis": "05000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D05000067",
+  "steckbrief_name": "Baugenehmigung Erteilung",
+  "json_schema_files": [
+    {
+      "filename": "S05000080V1.0_2025-11-25-1764059089505.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-11-25-1764059089505.schema.json",
+      "upload_time": "2025-11-25T08:24:49.505785Z"
+    },
+    {
+      "filename": "S05000080V1.0_2025-04-22-1745311054519.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-04-22-1745311054519.schema.json",
+      "upload_time": "2025-04-22T08:37:34.519017Z"
+    },
+    {
+      "filename": "S05000080V1.0_2024-01-22-1705942675260.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2024-01-22-1705942675260.schema.json",
+      "upload_time": "2024-01-22T16:57:55.260094Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S05000080V1.0_2026-08-02-1785689268450.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2026-08-02-1785689268450.xsd",
+      "upload_time": "2026-08-02T16:47:48.450581Z"
+    },
+    {
+      "filename": "S05000080V1.0_2026-05-04-1777904916432.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2026-05-04-1777904916432.xsd",
+      "upload_time": "2026-05-04T14:28:36.432937Z"
+    },
+    {
+      "filename": "S05000080V1.0_2026-04-10-1775811989887.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2026-04-10-1775811989887.xsd",
+      "upload_time": "2026-04-10T09:06:29.887423Z"
+    },
+    {
+      "filename": "S05000080V1.0_2025-12-02-1764682796964.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-12-02-1764682796964.xsd",
+      "upload_time": "2025-12-02T13:39:56.964618Z"
+    },
+    {
+      "filename": "S05000080V1.0_2025-11-25-1764059090272.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-11-25-1764059090272.xsd",
+      "upload_time": "2025-11-25T08:24:50.272140Z"
+    },
+    {
+      "filename": "S05000080V1.0_2025-10-16-1760599044736.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-10-16-1760599044736.xsd",
+      "upload_time": "2025-10-16T07:17:24.736880Z"
+    },
+    {
+      "filename": "S05000080V1.0_2025-04-22-1745311055221.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-04-22-1745311055221.xsd",
+      "upload_time": "2025-04-22T08:37:35.221210Z"
+    },
+    {
+      "filename": "S05000080V1.0_2024-01-22-1705942676068.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2024-01-22-1705942676068.xsd",
+      "upload_time": "2024-01-22T16:57:56.068795Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 565967,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S05000080V1.0_2025-11-25-1764059089505.schema.json",
+  "schema_json_bytes": 57382,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0",
+      "is_latest": true,
+      "name": "Baugenehmigung Erteilung"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

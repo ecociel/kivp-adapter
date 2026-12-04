@@ -1,0 +1,68 @@
+{
+  "fim_id": "S05000001307",
+  "fim_version": "1.0.0",
+  "domain_tag": "Gewerbe",
+  "reason": "NRW XDF3 silber: Erlaubnis Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer, Wohnimmobilienverwalter",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:56:54.142189+01:00",
+  "errors": [
+    "POST converter -> 413: <html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n"
+  ],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S05000001307/1.0.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S05000001307/1.0.0/xdf",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000000001/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Antrag auf Erlaubnis für Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer und Wohnimmobilienverwalter",
+  "bezeichnung": "Antrag auf Erlaubnis für Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer und Wohnimmobilienverwalter",
+  "nummernkreis": "05000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (silber)",
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "json_schema_files": [],
+  "xsd_files": [
+    {
+      "filename": "S05000001307V1.0.0_2026-08-02-1785691124408.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-08-02-1785691124408.xsd",
+      "upload_time": "2026-08-02T17:18:44.408963Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-05-04-1777904855215.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-05-04-1777904855215.xsd",
+      "upload_time": "2026-05-04T14:27:35.215081Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-04-10-1775811872625.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-04-10-1775811872625.xsd",
+      "upload_time": "2026-04-10T09:04:32.625588Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-03-23-1774281266014.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-03-23-1774281266014.xsd",
+      "upload_time": "2026-03-23T15:54:26.014464Z"
+    },
+    {
+      "filename": "S05000001307V1.0.0_2026-03-18-1773845685878.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S05000001307V1.0.0_2026-03-18-1773845685878.xsd",
+      "upload_time": "2026-03-18T14:54:45.878287Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 29170981,
+  "schema_json_source": "not-offered",
+  "converter_status": 413,
+  "converter_content_type": "text/html",
+  "converter_error_excerpt": "<html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx/1.26.3</center>\r\n</body>\r\n</html>\r\n",
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Default-Dokumentsteckbrief"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

@@ -1,0 +1,73 @@
+{
+  "fim_id": "S01000000010",
+  "fim_version": "1.0.0",
+  "domain_tag": "Soziales",
+  "reason": "SH XDF3 Entwurf: Anzeige Betrieb einer Röntgeneinrichtung (Strahlenschutz / health-adjacent)",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:37:13.531847+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S01000000010/1.0.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S01000000010/1.0.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2025-12-15-1765816607208.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000000001/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Anzeige des Betriebs einer Röntgeneinrichtung oder der wesentlichen Änderung des Betriebs Entgegennahme",
+  "bezeichnung": "Anzeige des Betriebs einer Röntgeneinrichtung oder der wesentlichen Änderung des Betriebs Entgegennahme",
+  "nummernkreis": "01000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "Entwurf",
+  "steckbrief_id": "D99000000001",
+  "steckbrief_name": "Default-Dokumentsteckbrief",
+  "json_schema_files": [
+    {
+      "filename": "S01000000010V1.0.0_2025-12-15-1765816607208.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2025-12-15-1765816607208.schema.json",
+      "upload_time": "2025-12-15T16:36:47.208018Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S01000000010V1.0.0_2026-08-02-1785689505908.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2026-08-02-1785689505908.xsd",
+      "upload_time": "2026-08-02T16:51:45.908949Z"
+    },
+    {
+      "filename": "S01000000010V1.0.0_2026-05-04-1777904696641.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2026-05-04-1777904696641.xsd",
+      "upload_time": "2026-05-04T14:24:56.641720Z"
+    },
+    {
+      "filename": "S01000000010V1.0.0_2026-04-10-1775811445680.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2026-04-10-1775811445680.xsd",
+      "upload_time": "2026-04-10T08:57:25.680831Z"
+    },
+    {
+      "filename": "S01000000010V1.0.0_2026-03-23-1774281050124.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2026-03-23-1774281050124.xsd",
+      "upload_time": "2026-03-23T15:50:50.124081Z"
+    },
+    {
+      "filename": "S01000000010V1.0.0_2025-12-15-1765816608033.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2025-12-15-1765816608033.xsd",
+      "upload_time": "2025-12-15T16:36:48.033650Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 372475,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S01000000010V1.0.0_2025-12-15-1765816607208.schema.json",
+  "schema_json_bytes": 20810,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Default-Dokumentsteckbrief"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

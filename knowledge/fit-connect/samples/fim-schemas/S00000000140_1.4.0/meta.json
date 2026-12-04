@@ -1,0 +1,53 @@
+{
+  "fim_id": "S00000000140",
+  "fim_version": "1.4.0",
+  "domain_tag": "Soziales",
+  "reason": "Bund XDF3 gold: Verpflichtungserklärung Aufenthaltserlaubnis",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:55:00.344500+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000000140/1.4.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000000140/1.4.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S00000000140V1.4.0_2026-11-05-1793898148952.schema.json",
+    "steckbrief": "https://fimportal.de/api/v1/document-profiles/D99000001765/1.0.0"
+  },
+  "schema_api_status": 200,
+  "name": "Verpflichtungserklärung Aufenthaltserlaubnis",
+  "bezeichnung": "Verpflichtungserklärung",
+  "nummernkreis": "00000",
+  "xdf_version": "3.0.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D99000001765",
+  "steckbrief_name": "Verpflichtungserklärung Aufenthaltserlaubnis",
+  "json_schema_files": [
+    {
+      "filename": "S00000000140V1.4.0_2026-11-05-1793898148952.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000140V1.4.0_2026-11-05-1793898148952.schema.json",
+      "upload_time": "2026-11-05T17:02:28.952807Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000000140V1.4.0_2026-11-05-1793898149733.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000000140V1.4.0_2026-11-05-1793898149733.xsd",
+      "upload_time": "2026-11-05T17:02:29.733685Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 246353,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S00000000140V1.4.0_2026-11-05-1793898148952.schema.json",
+  "schema_json_bytes": 16396,
+  "steckbrief_versions_seen": [
+    {
+      "fim_version": "1.0.0",
+      "is_latest": true,
+      "name": "Verpflichtungserklärung Aufenthaltserlaubnis"
+    }
+  ],
+  "steckbrief_status": 200,
+  "steckbrief_prozesse": [],
+  "leistungsschluessel": []
+}

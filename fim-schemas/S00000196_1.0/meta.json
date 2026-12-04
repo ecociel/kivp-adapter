@@ -1,0 +1,68 @@
+{
+  "fim_id": "S00000196",
+  "fim_version": "1.0",
+  "domain_tag": "Soziales",
+  "reason": "Bund XDF2 gold: Hilfe zum Lebensunterhalt Bewilligung",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:37:00.633994+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S00000196/1.0",
+    "xdf": "https://fimportal.de/api/v1/schemas/S00000196/1.0/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2025-12-17-1765976456830.schema.json"
+  },
+  "schema_api_status": 200,
+  "name": "Hilfe zum Lebensunterhalt Bewilligung ",
+  "bezeichnung": "Antrag auf Hilfe zum Lebensunterhalt",
+  "nummernkreis": "00000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": null,
+  "steckbrief_name": null,
+  "json_schema_files": [
+    {
+      "filename": "S00000196V1.0_2025-12-17-1765976456830.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2025-12-17-1765976456830.schema.json",
+      "upload_time": "2025-12-17T13:00:56.830082Z"
+    },
+    {
+      "filename": "S00000196V1.0_2024-01-22-1705942284460.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2024-01-22-1705942284460.schema.json",
+      "upload_time": "2024-01-22T16:51:24.460730Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S00000196V1.0_2026-08-02-1785690913467.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2026-08-02-1785690913467.xsd",
+      "upload_time": "2026-08-02T17:15:13.467233Z"
+    },
+    {
+      "filename": "S00000196V1.0_2026-05-04-1777904654894.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2026-05-04-1777904654894.xsd",
+      "upload_time": "2026-05-04T14:24:14.894940Z"
+    },
+    {
+      "filename": "S00000196V1.0_2026-04-10-1775811336971.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2026-04-10-1775811336971.xsd",
+      "upload_time": "2026-04-10T08:55:36.971397Z"
+    },
+    {
+      "filename": "S00000196V1.0_2025-12-17-1765976457784.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2025-12-17-1765976457784.xsd",
+      "upload_time": "2025-12-17T13:00:57.784703Z"
+    },
+    {
+      "filename": "S00000196V1.0_2024-01-22-1705942285617.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2024-01-22-1705942285617.xsd",
+      "upload_time": "2024-01-22T16:51:25.617400Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 535158,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S00000196V1.0_2025-12-17-1765976456830.schema.json",
+  "schema_json_bytes": 35884,
+  "leistungsschluessel": []
+}

@@ -1,0 +1,69 @@
+{
+  "fim_id": "S60000011",
+  "fim_version": "2.2",
+  "domain_tag": "cross-cutting",
+  "reason": "FIM-Bausteine / BOB XDF2 gold: harmonized Baukastenelemente (S60000011), included as the shared field vocabulary reference",
+  "fetched": "2026-12-01",
+  "fetched_at": "2026-12-01T14:39:41.910685+01:00",
+  "errors": [],
+  "urls": {
+    "schema_json_api": "https://fimportal.de/api/v1/schemas/S60000011/2.2",
+    "xdf": "https://fimportal.de/api/v1/schemas/S60000011/2.2/xdf",
+    "json_schema_offered": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2025-12-17-1765977922119.schema.json"
+  },
+  "schema_api_status": 200,
+  "name": "BOB",
+  "bezeichnung": "BOB",
+  "nummernkreis": "60000",
+  "xdf_version": "2.0",
+  "freigabe_status_label": "fachlich freigegeben (gold)",
+  "steckbrief_id": "D00000001",
+  "steckbrief_name": null,
+  "json_schema_files": [
+    {
+      "filename": "S60000011V2.2_2025-12-17-1765977922119.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2025-12-17-1765977922119.schema.json",
+      "upload_time": "2025-12-17T13:25:22.119085Z"
+    },
+    {
+      "filename": "S60000011V2.2_2025-06-17-1750152433968.schema.json",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2025-06-17-1750152433968.schema.json",
+      "upload_time": "2025-06-17T09:27:13.968291Z"
+    }
+  ],
+  "xsd_files": [
+    {
+      "filename": "S60000011V2.2_2026-08-02-1785690093026.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2026-08-02-1785690093026.xsd",
+      "upload_time": "2026-08-02T17:01:33.026201Z"
+    },
+    {
+      "filename": "S60000011V2.2_2026-05-04-1777905938133.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2026-05-04-1777905938133.xsd",
+      "upload_time": "2026-05-04T14:45:38.133756Z"
+    },
+    {
+      "filename": "S60000011V2.2_2026-04-10-1775813260932.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2026-04-10-1775813260932.xsd",
+      "upload_time": "2026-04-10T09:27:40.932553Z"
+    },
+    {
+      "filename": "S60000011V2.2_2025-12-17-1765977923442.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2025-12-17-1765977923442.xsd",
+      "upload_time": "2025-12-17T13:25:23.442813Z"
+    },
+    {
+      "filename": "S60000011V2.2_2025-06-17-1750152435173.xsd",
+      "url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2025-06-17-1750152435173.xsd",
+      "upload_time": "2025-06-17T09:27:15.173409Z"
+    }
+  ],
+  "xdf_status": 200,
+  "xdf_bytes": 27340989,
+  "json_schema_offered_status": 200,
+  "schema_json_source": "portal-immutable-url",
+  "schema_json_url": "https://schema.fim.fitko.net/immutable/schemas/S60000011V2.2_2025-12-17-1765977922119.schema.json",
+  "schema_json_bytes": 74476,
+  "steckbrief_versions_seen": [],
+  "leistungsschluessel": []
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.fitko.de/fit-connect/metadata/SCHEMA_VERSION/metadata.schema.json",
+  "contentStructure": {
+    "data": {
+      "submissionSchema": {
+        "schemaUri": "urn:xoev-de:xfall:standard:fim-s00000000012_1.0.0",
+        "mimeType": "application/xml"
+      },
+      "hash": {
+        "type": "sha512",
+        "content": "2580cd1950cde3c0f7dbcad9d713b5a760c4b54eda10e79e42eb8b21f33b8310f5dfcc9301fb071b05f6fe148371cfa6d061a7241148abdb907a60537f5bd0d2"
+      }
+    },
+    "attachments": [
+      {
+        "attachmentId": "8a603c7a-ce54-45d1-90a7-bbeae09c5e50",
+        "purpose": "form",
+        "mimeType": "application/pdf",
+        "signature": {
+          "signatureFormat": "cms",
+          "detachedSignature": true,
+          "content": "TG9yZW1JcHN1bVNpbmVEb2xvckFtZXRIaXBzZXIgU2F5IFdPT1AgQk9PUGJpQmFtCg=="
+        },
+        "hash": {
+          "type": "sha512",
+          "content": "c02b84b1cde00211f61d484cfc69feaf7f51878aa75c59e6948093942ea5164026ed4daadc5c2c57a15acbda9e09ec51690f80f5b2152d1c0e4ca37cd53a023a"
+        }
+      },
+      {
+        "attachmentId": "706f5a33-c019-4062-bd21-23b3e72a4d09",
+        "purpose": "attachment",
+        "mimeType": "application/pdf",
+        "hash": {
+          "type": "sha512",
+          "content": "80ecba74491f89a9056f0a0c37fd35eb3166728ca031abb0635bd00a77d2d162ac62d526437032ea1d099fcde0be88e33588a7063d712aaab36b3e23e0aedd90"
+        },
+        "signature": {
+          "signatureFormat": "cms",
+          "detachedSignature": true,
+          "content": "TG9yZW1JcHN1bVNpbmVEb2xvckFtZXRIaXBzZXIgU2F5IFdPT1AgQk9PUGJpQmFtCg=="
+        }
+      }
+    ]
+  },
+  "paymentInformation": {
+    "transactionUrl": "https://payment.bundesland.zzzz/api/v1/paymenttransaction/12002312/MELD-ANT-FORM-4711/2ec6dad2-5606-4a85-82bc-19521ed5e192",
+    "transactionReference": "KA-2021-5678",
+    "transactionId": "2ec6dcc2-5606-4a95-82bc-19521fd5e192",
+    "paymentMethod": "GIROPAY",
+    "status": "CANCELED"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "summary": {
+    "schemas": 50,
+    "total_field_occurrences": 3864,
+    "baukasten": {
+      "shared_2plus": 717,
+      "shared_5plus": 717,
+      "provider_specific": 0,
+      "shared_2plus_pct": 18.6,
+      "shared_5plus_pct": 18.6,
+      "provider_specific_pct": 0.0
+    },
+    "concept": {
+      "shared_2plus": 884,
+      "shared_5plus": 884,
+      "provider_specific": 1,
+      "shared_2plus_pct": 22.9,
+      "shared_5plus_pct": 22.9,
+      "provider_specific_pct": 0.0
+    },
+    "jsonschema": {
+      "shared_2plus": 2014,
+      "shared_5plus": 993,
+      "provider_specific": 1850,
+      "shared_2plus_pct": 52.1,
+      "shared_5plus_pct": 25.7,
+      "provider_specific_pct": 47.9
+    }
+  },
+  "xdf2_xdf3_pairs": {
+    "Wohngeld Mietzuschuss": {
+      "xdf2_id": "S00000159",
+      "xdf3_id": "S00000000159",
+      "xdf2_field_count": 173,
+      "xdf3_field_count": 170,
+      "xdf2_baukasten_concepts": 21,
+      "xdf3_baukasten_concepts": 17,
+      "common_baukasten_concepts": 17,
+      "baukasten_overlap_pct": 81.0
+    },
+    "Schwerbehindertenausweis": {
+      "xdf2_id": "S00000138",
+      "xdf3_id": "S00000000138",
+      "xdf2_field_count": 18,
+      "xdf3_field_count": 18,
+      "xdf2_baukasten_concepts": 0,
+      "xdf3_baukasten_concepts": 0,
+      "common_baukasten_concepts": 0,
+      "baukasten_overlap_pct": 0.0
+    }
+  },
+  "concept_frequencies": {
+    "baukasten": {
+      "strasse": {
+        "schema_count": 44,
+        "field_count": 44
+      },
+      "hausnummer": {
+        "schema_count": 44,
+        "field_count": 44
+      },
+      "postleitzahl": {
+        "schema_count": 44,
+        "field_count": 44
+      },
+      "ort": {
+        "schema_count": 44,
+        "field_count": 45
+      },
+      "familienname": {
+        "schema_count": 44,
+        "field_count": 44
+      },
+      "vornamen": {
+        "schema_count": 44,
+        "field_count": 46
+      },
+      "anschrift_zusatz": {
+        "schema_count": 43,
+        "field_count": 43
+      },
+      "email": {
+        "schema_count": 43,
+        "field_count": 43
+      },
+      "telefon": {
+        "schema_count": 40,
+        "field_count": 40
+      },
+      "telefax": {
+        "schema_count": 33,
+        "field_count": 33
+      },
+      "doktorgrade": {
+        "schema_count": 33,
+        "field_count": 33
+      },
+      "zeile_anschrift": {
+        "schema_count": 32,
+        "field_count": 32
+      },
+      "geburtstag": {
+        "schema_count": 30,
+        "field_count": 30
+      },
+      "geburtsmonat": {
+        "schema_count": 30,
+        "field_count": 30
+      },
+      "geburtsjahr": {
+        "schema_count": 30,
+        "field_count": 30
+      },
+      "geburtsname": {
+        "schema_count": 29,
+        "field_count": 30
+      },
+      "staat": {
+        "schema_count": 27,
+        "field_count": 28
+      },
+      "geburtsort": {
+        "schema_count": 24,
+        "field_count": 25
+      },
+      "postfach": {
+        "schema_count": 24,
+        "field_count": 24
+      },
+      "staatsangehoerigkeit": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "geschlecht": {
+        "schema_count": 13,
+        "field_count": 14
+      }
+    },
+    "top_shared_field_ids": {
+      "F60000227": {
+        "schema_count": 29,
+        "field_count": 29
+      },
+      "F60000228": {
+        "schema_count": 29,
+        "field_count": 31
+      },
+      "F60000242": {
+        "schema_count": 29,
+        "field_count": 29
+      },
+      "F60000243": {
+        "schema_count": 29,
+        "field_count": 29
+      },
+      "F60000244": {
+        "schema_count": 29,
+        "field_count": 29
+      },
+      "F60000246": {
+        "schema_count": 29,
+        "field_count": 29
+      },
+      "F60000247": {
+        "schema_count": 29,
+        "field_count": 30
+      },
+      "F60000240": {
+        "schema_count": 28,
+        "field_count": 28
+      },
+      "F60000248": {
+        "schema_count": 28,
+        "field_count": 28
+      },
+      "F60000261": {
+        "schema_count": 27,
+        "field_count": 28
+      },
+      "F60000262": {
+        "schema_count": 25,
+        "field_count": 25
+      },
+      "F60000249": {
+        "schema_count": 24,
+        "field_count": 24
+      },
+      "F60000241": {
+        "schema_count": 24,
+        "field_count": 24
+      },
+      "F60000229": {
+        "schema_count": 24,
+        "field_count": 24
+      },
+      "F60000263": {
+        "schema_count": 21,
+        "field_count": 21
+      },
+      "F60000319": {
+        "schema_count": 21,
+        "field_count": 21
+      },
+      "F60000230": {
+        "schema_count": 18,
+        "field_count": 19
+      },
+      "F60000322": {
+        "schema_count": 17,
+        "field_count": 17
+      },
+      "F60000231": {
+        "schema_count": 16,
+        "field_count": 16
+      },
+      "F60000232": {
+        "schema_count": 16,
+        "field_count": 16
+      },
+      "F60000233": {
+        "schema_count": 16,
+        "field_count": 16
+      },
+      "F60000234": {
+        "schema_count": 16,
+        "field_count": 17
+      },
+      "F60000000243": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000244": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000246": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000247": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000248": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000227": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000228": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000236": {
+        "schema_count": 15,
+        "field_count": 15
+      },
+      "F60000000242": {
+        "schema_count": 14,
+        "field_count": 14
+      },
+      "F60000000231": {
+        "schema_count": 14,
+        "field_count": 14
+      },
+      "F60000000232": {
+        "schema_count": 14,
+        "field_count": 14
+      },
+      "F60000000233": {
+        "schema_count": 14,
+        "field_count": 14
+      },
+      "F60000345": {
+        "schema_count": 13,
+        "field_count": 14
+      },
+      "F60000332": {
+        "schema_count": 13,
+        "field_count": 14
+      },
+      "F60000000240": {
+        "schema_count": 12,
+        "field_count": 12
+      },
+      "F60000000230": {
+        "schema_count": 11,
+        "field_count": 11
+      },
+      "F60000000263": {
+        "schema_count": 10,
+        "field_count": 10
+      },
+      "F60000330": {
+        "schema_count": 10,
+        "field_count": 10
+      },
+      "F60000053": {
+        "schema_count": 10,
+        "field_count": 10
+      },
+      "F60000000319": {
+        "schema_count": 9,
+        "field_count": 10
+      },
+      "F60000000241": {
+        "schema_count": 9,
+        "field_count": 9
+      },
+      "F60000000229": {
+        "schema_count": 9,
+        "field_count": 9
+      },
+      "F60000235": {
+        "schema_count": 9,
+        "field_count": 10
+      },
+      "F60000000261": {
+        "schema_count": 8,
+        "field_count": 8
+      },
+      "F60000000234": {
+        "schema_count": 8,
+        "field_count": 8
+      },
+      "F60000296": {
+        "schema_count": 8,
+        "field_count": 9
+      },
+      "F60000321": {
+        "schema_count": 8,
+        "field_count": 8
+      },
+      "F60000292": {
+        "schema_count": 8,
+        "field_count": 8
+      }
+    }
+  }
+}
