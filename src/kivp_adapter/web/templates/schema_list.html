@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}FIM Schemas | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>FIM Canonical Schemas</h1>
+<form method="get">
+  <input type="text" name="q" value="{{ query }}" placeholder="Search schema ID or title">
+  <select name="xdf">
+    <option value="">All XDF versions</option>
+    <option value="2.0" {% if xdf_filter == "2.0" %}selected{% endif %}>XDF 2.0</option>
+    <option value="3.0.0" {% if xdf_filter == "3.0.0" %}selected{% endif %}>XDF 3.0.0</option>
+  </select>
+  <button type="submit">Filter</button>
+</form>
+
+<table>
+  <thead>
+    <tr><th>Schema ID</th><th>Version</th><th>XDF</th><th>Title</th><th>Fields</th><th>Rules</th><th>Depth</th></tr>
+  </thead>
+  <tbody>
+    {% for s in schemas %}
+    <tr>
+      <td><a href="{% url 'schema_detail' s.id %}"><code>{{ s.schema_id }}</code></a></td>
+      <td>{{ s.version }}</td>
+      <td><span class="badge">{{ s.xdf_version }}</span></td>
+      <td>{{ s.name }}</td>
+      <td>{{ s.field_count }}</td>
+      <td>{{ s.rule_count }}</td>
+      <td>{{ s.max_depth }}</td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="7">No schemas imported yet.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

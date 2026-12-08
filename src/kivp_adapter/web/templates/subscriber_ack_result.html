@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}SET Sent | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>Security Event Token Sent</h1>
+<p>
+  <a href="{% url 'subscriber_inbox' %}">Back to Subscriber Inbox</a>
+  {% if local_record %}
+    | <a href="{% url 'submission_detail' local_record.id %}">Open local SubmissionRecord</a>
+  {% endif %}
+</p>
+
+<h2>Acknowledgement Summary</h2>
+<table>
+  <tbody>
+    <tr>
+      <th>Decision</th>
+      <td>
+        {% if ack_result.decision.value == "accept" %}
+          <span class="badge badge-ok">accept-submission</span>
+        {% else %}
+          <span class="badge badge-warn">reject-submission</span>
+        {% endif %}
+      </td>
+    </tr>
+    <tr><th>Event Type URI</th><td><code>{{ ack_result.event_type_uri }}</code></td></tr>
+    <tr><th>SET Event ID (jti)</th><td><code>{{ ack_result.jti }}</code></td></tr>
+    <tr><th>Issued At (UTC)</th><td>{{ issued_at_utc }} (<code>{{ ack_result.iat }}</code>)</td></tr>
+    <tr><th>Submission ID</th><td><code>{{ ack_result.submission_id }}</code></td></tr>
+    <tr><th>Case ID</th><td><code>{{ ack_result.case_id }}</code></td></tr>
+  </tbody>
+</table>
+
+{% if local_record %}
+<h2>Verify Event Log</h2>
+<form method="post" action="{% url 'submission_poll_events' local_record.id %}">
+  {% csrf_token %}
+  <div class="actions">
+    <button type="submit" class="btn-secondary">Poll FIT-Connect TEST events for local record</button>
+  </div>
+</form>
+{% endif %}
+
+<h2>Signed SET Payload (1.2.2)</h2>
+<pre>{{ pretty_set_payload }}</pre>
+{% endblock %}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}KIVP-adapter{% endblock %}</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 1040px; margin: 2rem auto; padding: 0 1rem; color: #1b1f24; line-height: 1.5; }
+    nav { display: flex; gap: 1rem; border-bottom: 1px solid #d0d7de; padding-bottom: 0.75rem; margin-bottom: 1.5rem; }
+    nav a { text-decoration: none; color: #0969da; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { text-align: left; border-bottom: 1px solid #d8dee4; padding: 0.5rem 0.6rem; vertical-align: top; }
+    pre, textarea { width: 100%; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.85rem; background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.75rem; box-sizing: border-box; overflow-x: auto; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.8rem; background: #ddf4ff; color: #0969da; }
+    .badge-ok { background: #dafbe1; color: #1a7f37; }
+    .badge-warn { background: #fff8c5; color: #9a6700; }
+    .badge-err { background: #ffebe9; color: #cf222e; }
+    button { background: #1f883d; color: #fff; border: 0; border-radius: 6px; padding: 0.5rem 1rem; font-weight: 600; cursor: pointer; }
+    button.btn-secondary { background: #0969da; }
+    button.btn-danger { background: #cf222e; }
+    fieldset { border: 1px solid #d0d7de; border-radius: 6px; padding: 0.85rem 1rem; margin: 1rem 0; }
+    legend { font-weight: 600; padding: 0 0.35rem; }
+    .form-row { margin: 0.65rem 0; }
+    .form-row label { display: block; margin-bottom: 0.25rem; }
+    .form-row input[type="text"], .form-row select { width: 100%; max-width: 34rem; padding: 0.4rem 0.6rem; border: 1px solid #d0d7de; border-radius: 6px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.85rem; background: #fff; }
+    .actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="{% url 'dashboard' %}">Dashboard</a>
+    <a href="{% url 'schema_list' %}">FIM Schemas</a>
+    <a href="{% url 'subscriber_inbox' %}">Subscriber Inbox</a>
+    <a href="{% url 'health' %}">Health</a>
+    <a href="/admin/">Admin</a>
+  </nav>
+  {% block content %}{% endblock %}
+</body>
+</html>

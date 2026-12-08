@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}Submission {{ record.id }} | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>Submission Record</h1>
+<p>
+  <a href="{% url 'dashboard' %}">Back to dashboard</a> |
+  <a href="{% url 'mapping_dry_run' record.mapping.id %}">New run for {{ record.mapping.name }}</a>
+</p>
+
+<h2>Summary</h2>
+<table>
+  <tbody>
+    <tr><th>Record ID</th><td><code>{{ record.id }}</code></td></tr>
+    <tr><th>Status</th><td><span class="badge {{ status_badge_class }}">{{ record.status }}</span></td></tr>
+    <tr><th>Mapping</th><td><strong>{{ record.mapping.name }}</strong> v{{ record.mapping.version }}</td></tr>
+    <tr>
+      <th>Target schema</th>
+      <td>
+        <a href="{% url 'schema_detail' record.mapping.target_schema.id %}">
+          {{ record.mapping.target_schema.schema_id }} v{{ record.mapping.target_schema.version }}
+        </a>
+      </td>
+    </tr>
+    <tr><th>Created at</th><td>{{ record.created_at }}</td></tr>
+    <tr>
+      <th>FIT-Connect Submission ID</th>
+      <td>
+        {% if record.fit_connect_submission_id %}
+          <code>{{ record.fit_connect_submission_id }}</code>
+        {% else %}
+          Not submitted
+        {% endif %}
+      </td>
+    </tr>
+    <tr>
+      <th>FIT-Connect Case ID</th>
+      <td>
+        {% if record.fit_connect_case_id %}
+          <code>{{ record.fit_connect_case_id }}</code>
+        {% else %}
+          Not submitted
+        {% endif %}
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+{% if record.fit_connect_submission_id %}
+<h2>FIT-Connect TEST Event Log</h2>
+<form method="post" action="{% url 'submission_poll_events' record.id %}">
+  {% csrf_token %}
+  <p><button type="submit" class="btn-secondary">Poll live FIT-Connect TEST events</button></p>
+</form>
+
+{% if poll_error %}
+<p><span class="badge badge-err">Event log error: {{ poll_error }}</span></p>
+{% elif polled %}
+  {% if live_events %}
+  <table>
+    <thead>
+      <tr><th>Event Type(s)</th><th>Issued At (UTC)</th><th>Issuer</th><th>Subject</th><th>Event ID (jti)</th></tr>
+    </thead>
+    <tbody>
+      {% for ev in live_events %}
+      <tr>
+        <td>
+          {% for et in ev.event_types %}
+            <div><code>{{ et }}</code></div>
+          {% empty %}
+            -
+          {% endfor %}
+        </td>
+        <td>{% if ev.issued_at_utc %}{{ ev.issued_at_utc }} (<code>{{ ev.iat }}</code>){% else %}-{% endif %}</td>
+        <td>{% if ev.iss %}<code>{{ ev.iss }}</code>{% else %}-{% endif %}</td>
+        <td>{% if ev.sub %}<code>{{ ev.sub }}</code>{% else %}-{% endif %}</td>
+        <td>{% if ev.jti %}<code>{{ ev.jti }}</code>{% else %}-{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No SET events returned for this submission yet.</p>
+  {% endif %}
+{% endif %}
+{% endif %}
+
+{% if record.validation_errors %}
+<h2>Validation &amp; Execution Errors</h2>
+<ul>
+  {% for err in record.validation_errors %}
+  <li><code>{{ err }}</code></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% if pretty_escalations %}
+<h2>WASM Escalations</h2>
+<pre>{{ pretty_escalations }}</pre>
+{% endif %}
+
+<h2>Mapped FIM Payload</h2>
+<pre>{{ pretty_mapped }}</pre>
+
+<h2>FIT-Connect v3 Metadata</h2>
+<pre>{{ pretty_metadata }}</pre>
+
+<h2>Canonical Input</h2>
+<pre>{{ pretty_canonical }}</pre>
+{% endblock %}

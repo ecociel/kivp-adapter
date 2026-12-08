@@ -5,13 +5,19 @@ description = "Generic FIT-Connect consumer mapping FIM canonical schema to prov
 authors = []
 requires-python = ">=3.12"
 dependencies = [
+    "django>=5.2",
+    "jsonschema>=4.23.0",
+    "jwcrypto>=1.5.6",
     "lxml>=6.2.1",
+    "psycopg[binary]>=3.2.0",
+    "pyyaml>=6.0.2",
     "requests>=2.34.2",
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = [
-    "pytest>=9.2.0",
+    "pytest>=9.0.0",
+    "pytest-django>=4.10.0",
 ]
 
 [project.scripts]
@@ -19,6 +25,16 @@ fetch-fim-catalog = "kivp_adapter.fetch_catalog:main"
 fetch-fim-samples = "kivp_adapter.fetch_samples:main"
 profile-fim-schemas = "kivp_adapter.profile_schemas:main"
 run-experiments = "kivp_adapter.experiments:main"
+kivp-generate-schemas = "kivp_adapter.schema_gen:main"
+kivp-fitconnect-probe = "kivp_adapter.fit_connect.probe:main"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "kivp_adapter.web.settings"
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = [
+    "error::FutureWarning",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]

@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>KIVP-adapter</h1>
+<p>PostgreSQL-backed FIM canonical schema registry, declarative mapping runner, and FIT-Connect TEST client.</p>
+
+<h2>Status</h2>
+<ul>
+  <li>Loaded FIM schemas: <strong>{{ schema_count }}</strong> (XDF 2.0: {{ xdf2_count }}, XDF 3.0.0: {{ xdf3_count }})</li>
+  <li>FIT-Connect target: <code>{{ fit_connect_submission_url }}</code></li>
+  <li>FIT-Connect TEST credentials:
+    {% if fit_connect_configured %}
+      <span class="badge badge-ok">Configured</span>
+    {% else %}
+      <span class="badge badge-warn">Not configured (register at portal.auth-testing.fit-connect.fitko.dev)</span>
+    {% endif %}
+  </li>
+  <li>FIT-Connect live TEST submission:
+    {% if fit_connect_live_ready %}
+      <span class="badge badge-ok">Ready</span>
+    {% else %}
+      <span class="badge badge-warn">Not ready (missing: {{ fit_connect_missing|join:", " }})</span>
+    {% endif %}
+  </li>
+  <li>FIT-Connect TEST Subscriber Inbox:
+    <a href="{% url 'subscriber_inbox' %}">Open Subscriber Inbox</a>
+  </li>
+</ul>
+
+<h2>Declarative mappings</h2>
+{% if mappings %}
+<table>
+  <thead>
+    <tr><th>Mapping</th><th>Target schema</th><th>Public service URN</th><th>Action</th></tr>
+  </thead>
+  <tbody>
+    {% for m in mappings %}
+    <tr>
+      <td><strong>{{ m.name }}</strong> v{{ m.version }}</td>
+      <td><a href="{% url 'schema_detail' m.target_schema.id %}">{{ m.target_schema.schema_id }} v{{ m.target_schema.version }}</a></td>
+      <td><code>{{ m.public_service_urn }}</code></td>
+      <td><a href="{% url 'mapping_dry_run' m.id %}">Validate / Send to TEST</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>No mappings loaded yet. Run <code>uv run python manage.py import_fim_schemas</code>.</p>
+{% endif %}
+
+<h2>Recent submission runs</h2>
+{% if recent_submissions %}
+<table>
+  <thead>
+    <tr><th>Timestamp</th><th>Mapping</th><th>Status</th><th>FIT-Connect Submission ID</th><th>Errors</th></tr>
+  </thead>
+  <tbody>
+    {% for rec in recent_submissions %}
+    <tr>
+      <td><a href="{% url 'submission_detail' rec.id %}">{{ rec.created_at }}</a></td>
+      <td>{{ rec.mapping.name }}</td>
+      <td><span class="badge">{{ rec.status }}</span></td>
+      <td>
+        {% if rec.fit_connect_submission_id %}
+          <a href="{% url 'submission_detail' rec.id %}"><code>{{ rec.fit_connect_submission_id }}</code></a>
+        {% else %}
+          -
+        {% endif %}
+      </td>
+      <td>{{ rec.validation_errors|length }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>No submission runs recorded yet.</p>
+{% endif %}
+{% endblock %}

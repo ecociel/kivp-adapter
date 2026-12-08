@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+{% block title %}Inbox Submission {{ submission_id }} | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>Subscriber Submission Inspection</h1>
+<p>
+  <a href="{% url 'subscriber_inbox' %}">Back to Subscriber Inbox</a>
+  {% if local_record %}
+    | <a href="{% url 'submission_detail' local_record.id %}">Open matching local SubmissionRecord</a>
+  {% endif %}
+</p>
+
+{% if detail_error %}
+<p><span class="badge badge-err">Decryption / fetch error: {{ detail_error }}</span></p>
+{% endif %}
+
+{% if ack_error %}
+<p><span class="badge badge-err">Acknowledgement error: {{ ack_error }}</span></p>
+{% endif %}
+
+{% if submission %}
+<h2>Envelope &amp; Integrity Summary</h2>
+<table>
+  <tbody>
+    <tr><th>Submission ID</th><td><code>{{ submission.submission_id }}</code></td></tr>
+    <tr><th>Case ID</th><td><code>{{ submission.case_id }}</code></td></tr>
+    <tr><th>Destination ID</th><td><code>{{ submission.destination_id }}</code></td></tr>
+    <tr>
+      <th>From Destination ID</th>
+      <td>{% if submission.from_destination_id %}<code>{{ submission.from_destination_id }}</code>{% else %}-{% endif %}</td>
+    </tr>
+    <tr>
+      <th>Public Service</th>
+      <td>
+        {% if submission.public_service_name %}{{ submission.public_service_name }} {% endif %}
+        {% if submission.public_service_identifier %}<code>{{ submission.public_service_identifier }}</code>{% elif not submission.public_service_name %}-{% endif %}
+      </td>
+    </tr>
+    <tr><th>Region</th><td>{% if submission.region %}<code>{{ submission.region }}</code>{% else %}-{% endif %}</td></tr>
+    <tr>
+      <th>v3 Metadata Schema</th>
+      <td>
+        {% if submission.metadata_errors %}
+          <span class="badge badge-err">Schema errors ({{ submission.metadata_errors|length }})</span>
+        {% else %}
+          <span class="badge badge-ok">Valid v3 metadata</span>
+        {% endif %}
+      </td>
+    </tr>
+    <tr>
+      <th>Fachdaten SHA-512</th>
+      <td>
+        {% if submission.data_sha512_matches is True %}
+          <span class="badge badge-ok">SHA-512 OK</span>
+        {% elif submission.data_sha512_matches is False %}
+          <span class="badge badge-err">SHA-512 MISMATCH</span>
+        {% else %}
+          <span class="badge">No encryptedData present</span>
+        {% endif %}
+      </td>
+    </tr>
+    <tr>
+      <th>Overall Integrity</th>
+      <td>
+        {% if submission.integrity_errors %}
+          <span class="badge badge-err">Integrity errors ({{ submission.integrity_errors|length }})</span>
+        {% else %}
+          <span class="badge badge-ok">All checks passed</span>
+        {% endif %}
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+{% if submission.integrity_errors %}
+<h2>Integrity Errors</h2>
+<ul>
+  {% for err in submission.integrity_errors %}
+  <li><code>{{ err }}</code></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h2>Attachments ({{ submission.attachments|length }})</h2>
+{% if submission.attachments %}
+<table>
+  <thead>
+    <tr>
+      <th>Attachment ID</th>
+      <th>Filename</th>
+      <th>MIME Type</th>
+      <th>Purpose</th>
+      <th>Size (bytes)</th>
+      <th>SHA-512 Check</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for att in submission.attachments %}
+    <tr>
+      <td><code>{{ att.attachment_id }}</code></td>
+      <td>{{ att.filename|default:"-" }}</td>
+      <td><code>{{ att.mime_type|default:"-" }}</code></td>
+      <td>{{ att.purpose|default:"-" }}</td>
+      <td>{{ att.size_bytes }}</td>
+      <td>
+        {% if att.hash_matches %}
+          <span class="badge badge-ok">SHA-512 OK</span>
+        {% else %}
+          <span class="badge badge-err">SHA-512 MISMATCH</span>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>No attachments included in this submission.</p>
+{% endif %}
+
+<h2>Decrypted Fachdaten</h2>
+{% if pretty_data %}
+<pre>{{ pretty_data }}</pre>
+{% else %}
+<p>No Fachdaten payload included.</p>
+{% endif %}
+
+<h2>Decrypted FIT-Connect v3 Metadata</h2>
+<pre>{{ pretty_metadata }}</pre>
+{% endif %}
+
+<h2>Send Signed Security Event Token (PS512)</h2>
+<p>
+  Signing private JWK (<code>{{ sig_jwk_name }}</code>):
+  {% if sig_jwk_present %}
+    <span class="badge badge-ok">Present</span>
+  {% else %}
+    <span class="badge badge-warn">Missing</span>
+  {% endif %}
+</p>
+
+{% if submission %}
+<fieldset>
+  <legend>Accept Submission (<code>accept-submission</code>)</legend>
+  <p>Re-fetches and verifies metadata, Fachdaten, attachment SHA-512 hashes, and JWE authentication tags server-side before signing and sending the PS512 SET.</p>
+  <form method="post" action="{% url 'subscriber_submission_ack' submission_id %}">
+    {% csrf_token %}
+    <input type="hidden" name="decision" value="accept">
+    <div class="actions">
+      <button type="submit">Accept submission</button>
+    </div>
+  </form>
+</fieldset>
+{% endif %}
+
+<fieldset>
+  <legend>Reject Submission (<code>reject-submission</code>)</legend>
+  <form method="post" action="{% url 'subscriber_submission_ack' submission_id %}">
+    {% csrf_token %}
+    <input type="hidden" name="decision" value="reject">
+    <div class="form-row">
+      <label for="id_problem_type">Problem Type URI</label>
+      <select id="id_problem_type" name="problem_type">
+        {% for uri, label in reject_problem_types %}
+        <option value="{{ uri }}">{{ label }} ({{ uri }})</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="id_problem_instance">Problem Instance</label>
+      <select id="id_problem_instance" name="problem_instance">
+        {% for inst in problem_instances %}
+        <option value="{{ inst }}">{{ inst }}</option>
+        {% endfor %}
+        {% if submission %}
+          {% for att in submission.attachments %}
+          <option value="attachment:{{ att.attachment_id }}">attachment:{{ att.attachment_id }}{% if att.filename %} ({{ att.filename }}){% endif %}</option>
+          {% endfor %}
+        {% endif %}
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="id_problem_title">Problem Title (optional override)</label>
+      <input id="id_problem_title" type="text" name="problem_title" value="" placeholder="Defaults to selected problem type label">
+    </div>
+    <div class="form-row">
+      <label for="id_problem_detail">Problem Detail (optional)</label>
+      <input id="id_problem_detail" type="text" name="problem_detail" value="" placeholder="Additional diagnostic detail">
+    </div>
+    <div class="actions">
+      <button type="submit" class="btn-danger">Reject submission</button>
+    </div>
+  </form>
+</fieldset>
+{% endblock %}

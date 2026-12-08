@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ schema.schema_id }} | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>{{ schema.name }}</h1>
+<p>
+  <code>{{ schema.schema_id }}</code> v{{ schema.version }}
+  (normalized XDF3 ID <code>{{ schema.schema_id_xdf3 }}</code>, XDF {{ schema.xdf_version }})
+</p>
+<ul>
+  <li>Fields: {{ schema.field_count }} | Groups: {{ schema.group_count }} | Rules: {{ schema.rule_count }} | Max depth: {{ schema.max_depth }}</li>
+  <li>Baukasten fields: {{ schema.baukasten_fields|join:", "|default:"none" }}</li>
+  <li>Leistungsschlüssel: {{ schema.leistungsschluessel|join:", "|default:"none" }}</li>
+</ul>
+
+{% if mappings %}
+<h2>Attached mappings</h2>
+<ul>
+  {% for m in mappings %}
+  <li><a href="{% url 'mapping_dry_run' m.id %}">{{ m.name }} v{{ m.version }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h2>Generated Hybrid JSON Schema (Draft 2020-12)</h2>
+<pre>{{ pretty_schema }}</pre>
+{% endblock %}

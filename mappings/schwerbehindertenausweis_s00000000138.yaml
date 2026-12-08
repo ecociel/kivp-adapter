@@ -1,0 +1,162 @@
+name: schwerbehindertenausweis_xdf3
+version: "1.0.0"
+target_schema_id: S00000000138
+target_schema_version: "1.2.0"
+public_service_urn: "urn:de:fim:leika:leistung:99015004037000"
+public_service_name: "Antrag auf Ausstellung eines Schwerbehindertenausweises"
+
+code_lists:
+  geschlecht_xpersonenstand_3:
+    male: "m"
+    female: "w"
+    diverse: "d"
+    unspecified: "x"
+  staatsangehoerigkeit_destatis:
+    DE: "000"
+    AT: "151"
+    CH: "158"
+    FR: "129"
+    TR: "163"
+
+rules:
+  - id: applicant_family_name
+    kind: direct
+    source: applicant.familienname
+    target: /G00000000855V1.0.0/F00000000013V1.5.0
+    required: true
+
+  - id: applicant_given_names
+    kind: direct
+    source: applicant.vornamen
+    target: /G00000000855V1.0.0/F00000000154V1.3.0
+
+  - id: applicant_gender
+    kind: codelist
+    source: applicant.geschlecht
+    target: /G00000000855V1.0.0/F00000001750V1.5.0
+    code_list: geschlecht_xpersonenstand_3
+    required: true
+
+  - id: applicant_birth_date
+    kind: date_split
+    source: applicant.geburtsdatum
+    day_target: /G00000000855V1.0.0/G00000000234V1.8.0/F00000000440V1.3.0
+    month_target: /G00000000855V1.0.0/G00000000234V1.8.0/F00000000441V1.2.0
+    year_target: /G00000000855V1.0.0/G00000000234V1.8.0/F00000000204V1.2.0
+    required: true
+
+  - id: applicant_nationalities
+    kind: codelist
+    source: applicant.staatsangehoerigkeit
+    target: /G00000000855V1.0.0/F00000000039V2.1.0
+    code_list: staatsangehoerigkeit_destatis
+    wrap_list: true
+    required: true
+
+  - id: applicant_street
+    kind: direct
+    source: applicant.address.strasse
+    target: /G00000000855V1.0.0/G00000000237V1.5.0/F00000000053V1.2.0
+    required: true
+
+  - id: applicant_house_number
+    kind: direct
+    source: applicant.address.hausnummer
+    target: /G00000000855V1.0.0/G00000000237V1.5.0/F00000000016V1.3.0
+
+  - id: applicant_house_number_ext
+    kind: direct
+    source: applicant.address.hausnummerzusatz
+    target: /G00000000855V1.0.0/G00000000237V1.5.0/F00000000084V1.2.0
+
+  - id: applicant_postal_code
+    kind: direct
+    source: applicant.address.postleitzahl
+    target: /G00000000855V1.0.0/G00000000237V1.5.0/F00000000054V1.3.0
+    required: true
+
+  - id: applicant_city
+    kind: direct
+    source: applicant.address.ort
+    target: /G00000000855V1.0.0/G00000000237V1.5.0/F00000000035V1.3.0
+    required: true
+
+  - id: applicant_address_extra
+    kind: direct
+    source: applicant.address.anschrift_zusatz
+    target: /G00000000855V1.0.0/G00000000237V1.5.0/F00000000027V1.3.0
+
+  - id: is_proxy_application
+    kind: direct
+    source: application.is_proxy
+    target: /F00000002253V1.0.0
+    required: true
+
+  - id: proxy_power_of_attorney
+    kind: attachment
+    source: proxy.vollmacht
+    target: /G00000001288V1.0.0/F00000002256V1.0.0
+    wrap_list: true
+    attachment_description: "Nachweis Vollmacht (F00000002256)"
+    when:
+      - source: application.is_proxy
+        equals: true
+
+  - id: proxy_family_name
+    kind: direct
+    source: proxy.familienname
+    target: /G00000001288V1.0.0/F00000000013V1.5.0
+    when:
+      - source: application.is_proxy
+        equals: true
+
+  - id: proxy_given_names
+    kind: direct
+    source: proxy.vornamen
+    target: /G00000001288V1.0.0/F00000000154V1.3.0
+    when:
+      - source: application.is_proxy
+        equals: true
+
+  - id: proxy_street
+    kind: direct
+    source: proxy.address.strasse
+    target: /G00000001288V1.0.0/G00000000237V1.5.0/F00000000053V1.2.0
+    when:
+      - source: application.is_proxy
+        equals: true
+
+  - id: proxy_postal_code
+    kind: direct
+    source: proxy.address.postleitzahl
+    target: /G00000001288V1.0.0/G00000000237V1.5.0/F00000000054V1.3.0
+    when:
+      - source: application.is_proxy
+        equals: true
+
+  - id: proxy_city
+    kind: direct
+    source: proxy.address.ort
+    target: /G00000001288V1.0.0/G00000000237V1.5.0/F00000000035V1.3.0
+    when:
+      - source: application.is_proxy
+        equals: true
+
+  - id: determination_notice_files
+    kind: attachment
+    source: attachments.feststellungsbescheid
+    target: /F00000002250V1.0.0
+    wrap_list: true
+    required: true
+    attachment_description: "Positiv beschiedener Antrag auf Feststellung der Behinderung (F00000002250)"
+
+  - id: mobility_exemption
+    kind: direct
+    source: application.mobility_exemption
+    target: /F00000002252V1.0.0
+
+  - id: passport_photo
+    kind: attachment
+    source: attachments.lichtbild
+    target: /F00000001019V1.1.0
+    attachment_description: "Lichtbild Person (F00000001019)"

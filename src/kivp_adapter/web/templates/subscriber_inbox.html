@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}Subscriber Inbox | KIVP-adapter{% endblock %}
+{% block content %}
+<h1>FIT-Connect TEST Subscriber Inbox</h1>
+<p>List pending pickups, decrypt Fachdaten and v3 metadata locally, verify SHA-512 digests, and send signed PS512 Security Event Tokens.</p>
+
+<h2>Subscriber Status</h2>
+<ul>
+  <li>FIT-Connect target: <code>{{ fit_connect_submission_url }}</code></li>
+  <li>Receiver destination:
+    {% if fit_connect_destination_id %}
+      <code>{{ fit_connect_destination_id }}</code>
+    {% else %}
+      <span class="badge badge-warn">All subscribed destinations (FIT_CONNECT_DESTINATION_ID unset)</span>
+    {% endif %}
+  </li>
+  <li>Local encryption private JWK (<code>{{ enc_jwk_name }}</code>):
+    {% if enc_jwk_present %}
+      <span class="badge badge-ok">Present</span>
+    {% else %}
+      <span class="badge badge-warn">Missing</span>
+    {% endif %}
+  </li>
+  <li>Local signing private JWK (<code>{{ sig_jwk_name }}</code>):
+    {% if sig_jwk_present %}
+      <span class="badge badge-ok">Present</span>
+    {% else %}
+      <span class="badge badge-warn">Missing</span>
+    {% endif %}
+  </li>
+</ul>
+
+<h2>Pending Pickups</h2>
+{% if inbox_error %}
+<p><span class="badge badge-err">Inbox error: {{ inbox_error }}</span></p>
+{% elif submissions %}
+<table>
+  <thead>
+    <tr>
+      <th>Submission ID</th>
+      <th>Case ID</th>
+      <th>Destination ID</th>
+      <th>Public Service</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for item in submissions %}
+    <tr>
+      <td><code>{{ item.submission_id }}</code></td>
+      <td><code>{{ item.case_id }}</code></td>
+      <td><code>{{ item.destination_id }}</code></td>
+      <td>
+        {% if item.public_service_name %}{{ item.public_service_name }}{% endif %}
+        {% if item.public_service_identifier %}
+          <div><code>{{ item.public_service_identifier }}</code></div>
+        {% elif not item.public_service_name %}
+          -
+        {% endif %}
+      </td>
+      <td>
+        <a href="{% url 'subscriber_submission_detail' item.submission_id %}">Decrypt &amp; inspect</a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>No pending submissions waiting for pickup.</p>
+{% endif %}
+{% endblock %}
